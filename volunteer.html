@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M5H07X8KP4"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-M5H07X8KP4');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Volunteer with IHYA NYC — Join Our Team | Muslim Professionals NYC</title>
+    <meta name="description" content="Join the volunteer leadership team at IHYA NYC. Help build community, plan events, and create content for Muslim young professionals in New York City.">
+    <meta name="keywords" content="Volunteer IHYA NYC, Muslim professionals NYC volunteer, Muslim community Queens volunteer, Islamic nonprofit NYC volunteer">
+    <meta name="author" content="IHYA NYC">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ihyanyc.org/volunteer">
+    <meta property="og:title" content="Volunteer with IHYA NYC — Join Our Team">
+    <meta property="og:description" content="Help build spaces for faith, connection, and community for Muslim professionals in New York City. Explore open volunteer roles.">
+    <meta property="og:image" content="https://ihyanyc.org/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://ihyanyc.org/volunteer">
+    <meta property="twitter:title" content="Volunteer with IHYA NYC — Join Our Team">
+    <meta property="twitter:description" content="Help build spaces for faith, connection, and community for Muslim professionals in New York City.">
+    <meta property="twitter:image" content="https://ihyanyc.org/og-image.jpg">
+
+    <link rel="canonical" href="https://ihyanyc.org/volunteer">
+    <link rel="icon" type="image/png" sizes="32x32" href="ihya-logo.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="ihya-logo.png">
+    <link rel="apple-touch-icon" href="ihya-logo.png">
+    <link rel="shortcut icon" href="ihya-logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <script async src="https://tally.so/widgets/embed.js"></script>
+
+    <style>
+        :root {
+            --ihya-green: #1B5E41;
+            --ihya-green-light: #2D7A5A;
+            --ihya-green-dark: #134332;
+            --ihya-gold: #B8A04A;
+            --ihya-cream: #F8F5F0;
+            --ihya-sand: #E8E2D9;
+            --ihya-text: #2C2C2C;
+            --ihya-text-light: #5A5A5A;
+            --ihya-white: #FFFFFF;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'DM Sans', sans-serif; color: var(--ihya-text); background: var(--ihya-cream); line-height: 1.6; }
+        h1, h2, h3 { font-family: 'Cormorant Garamond', serif; font-weight: 500; line-height: 1.2; }
+
+        /* Navigation */
+        nav { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; padding: 1rem 4%; display: flex; justify-content: space-between; align-items: center; background: rgba(248, 245, 240, 0.95); backdrop-filter: blur(10px); transition: all 0.3s ease; }
+        nav.scrolled { padding: 0.6rem 4%; box-shadow: 0 2px 20px rgba(0,0,0,0.08); }
+        .logo img { height: 55px; transition: all 0.3s ease; }
+        nav.scrolled .logo img { height: 45px; }
+        .nav-links { display: flex; gap: 2.5rem; align-items: center; }
+        .nav-links a { text-decoration: none; color: var(--ihya-text); font-size: 0.9rem; font-weight: 500; transition: color 0.3s ease; }
+        .nav-links a:hover { color: var(--ihya-green); }
+        .sustain-btn { background: var(--ihya-green) !important; color: var(--ihya-white) !important; padding: 0.75rem 1.75rem; border-radius: 50px; box-shadow: 0 4px 15px rgba(27, 94, 65, 0.3); border: none; cursor: pointer; font-family: inherit; font-size: 0.9rem; font-weight: 500; transition: all 0.3s ease; }
+        .sustain-btn:hover { background: var(--ihya-green-dark) !important; transform: translateY(-2px); }
+        .mobile-menu-btn { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; z-index: 1001; }
+        .mobile-menu-btn span { width: 25px; height: 2px; background: var(--ihya-text); transition: all 0.3s ease; }
+        .mobile-menu-btn.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+        .mobile-menu-btn.active span:nth-child(2) { opacity: 0; }
+        .mobile-menu-btn.active span:nth-child(3) { transform: rotate(-45deg) translate(7px, -6px); }
+        .mobile-overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.5); z-index: 999; }
+        .mobile-overlay.active { display: block; }
+
+        /* Donation Modal */
+        .donation-modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); z-index: 2000; align-items: center; justify-content: center; }
+        .donation-modal.active { display: flex; }
+        .donation-modal-content { position: relative; width: 90%; max-width: 1000px; height: 85vh; background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,0.3); }
+        .donation-modal-header { background: var(--ihya-green); color: white; padding: 1rem 1.5rem; display: flex; justify-content: space-between; align-items: center; }
+        .donation-modal-header h3 { font-size: 1.2rem; }
+        .modal-close { background: none; border: none; color: white; font-size: 2rem; cursor: pointer; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 50%; transition: background 0.3s; }
+        .modal-close:hover { background: rgba(255,255,255,0.2); }
+        .donation-modal iframe { width: 100%; height: calc(100% - 60px); border: none; }
+
+        /* Page Header */
+        .page-hero { padding: 9rem 4% 4.5rem; background: linear-gradient(135deg, var(--ihya-green-dark) 0%, var(--ihya-green) 100%); color: var(--ihya-white); text-align: center; }
+        .page-hero-badge { display: inline-block; padding: 0.35rem 1rem; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.25); border-radius: 50px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 1.25rem; }
+        .page-hero h1 { font-size: clamp(2.4rem, 5vw, 3.8rem); margin-bottom: 1.25rem; }
+        .page-hero p { font-size: 1.15rem; color: var(--ihya-cream); max-width: 680px; margin: 0 auto 2rem; opacity: 0.95; }
+        .hero-cta-btn { display: inline-block; background: var(--ihya-white); color: var(--ihya-green-dark); padding: 0.95rem 2.25rem; border-radius: 50px; text-decoration: none; font-weight: 600; transition: all 0.3s ease; box-shadow: 0 4px 20px rgba(0,0,0,0.15); }
+        .hero-cta-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(0,0,0,0.22); }
+
+        /* Sections */
+        section { padding: 4.5rem 4%; }
+        .section-header { text-align: center; max-width: 720px; margin: 0 auto 3rem; }
+        .section-header h2 { font-size: clamp(2rem, 4vw, 2.8rem); color: var(--ihya-green-dark); margin-bottom: 0.75rem; }
+        .section-header p { color: var(--ihya-text-light); font-size: 1.05rem; }
+
+        /* Roles Grid */
+        #roles { background: var(--ihya-cream); }
+        .roles-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem; max-width: 1240px; margin: 0 auto; align-items: stretch; }
+        .role-card { background: var(--ihya-white); border-radius: 18px; padding: 2.25rem; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(0,0,0,0.05); border: 1px solid rgba(232, 226, 217, 0.8); transition: all 0.3s ease; }
+        .role-card:hover { transform: translateY(-5px); box-shadow: 0 14px 35px rgba(0,0,0,0.09); }
+        .role-card.open-pitch { background: linear-gradient(to bottom, #FFFFFF 0%, #FBF9F5 100%); border: 1px solid rgba(184, 160, 74, 0.45); }
+
+        .role-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+        .role-badge { display: inline-block; padding: 0.25rem 0.75rem; border-radius: 50px; font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; background: rgba(27,94,65,0.1); color: var(--ihya-green); }
+        .role-badge.gold { background: rgba(184,160,74,0.16); color: #8C7628; }
+
+        .role-card h3 { font-size: 1.6rem; color: var(--ihya-green-dark); margin-bottom: 1rem; }
+        .role-meta { background: var(--ihya-cream); border-radius: 12px; padding: 0.9rem 1.1rem; margin-bottom: 1.25rem; font-size: 0.88rem; color: var(--ihya-text); display: flex; flex-direction: column; gap: 0.35rem; }
+        .role-meta strong { color: var(--ihya-green-dark); font-weight: 600; }
+
+        .role-summary { color: var(--ihya-text-light); font-size: 0.96rem; margin-bottom: 1.25rem; }
+        .role-bullets-title { font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ihya-green-dark); margin-bottom: 0.6rem; }
+        .role-bullets { list-style: none; margin-bottom: 1.75rem; display: flex; flex-direction: column; gap: 0.6rem; }
+        .role-bullets li { position: relative; padding-left: 1.25rem; font-size: 0.92rem; color: var(--ihya-text-light); }
+        .role-bullets li::before { content: "•"; position: absolute; left: 0; color: var(--ihya-green); font-weight: bold; font-size: 1.1rem; line-height: 1.3; }
+        .role-bullets li strong { color: var(--ihya-text); font-weight: 600; }
+
+        .apply-role-btn { width: 100%; background: var(--ihya-green); color: var(--ihya-white); border: none; padding: 0.95rem 1.5rem; border-radius: 50px; font-family: 'DM Sans', sans-serif; font-size: 0.95rem; font-weight: 500; cursor: pointer; transition: all 0.25s ease; text-align: center; text-decoration: none; display: inline-block; margin-top: auto; }
+        .apply-role-btn:hover { background: var(--ihya-green-dark); transform: translateY(-2px); box-shadow: 0 6px 18px rgba(27,94,65,0.25); }
+
+        /* Application Embed Section */
+        #apply { background: var(--ihya-white); border-top: 1px solid var(--ihya-sand); }
+        .form-wrapper { max-width: 780px; margin: 0 auto; background: var(--ihya-cream); padding: 2.5rem 2rem; border-radius: 20px; box-shadow: 0 8px 30px rgba(0,0,0,0.05); border: 1px solid var(--ihya-sand); }
+        .selected-role-banner { display: none; background: rgba(27,94,65,0.1); border: 1px solid rgba(27,94,65,0.25); color: var(--ihya-green-dark); padding: 0.85rem 1.25rem; border-radius: 12px; margin-bottom: 1.5rem; font-size: 0.95rem; justify-content: space-between; align-items: center; gap: 1rem; }
+        .selected-role-banner.active { display: flex; }
+        .clear-role-btn { background: none; border: none; color: var(--ihya-green); font-weight: 600; font-size: 0.85rem; cursor: pointer; text-decoration: underline; }
+        .tally-fallback { text-align: center; margin-top: 1.25rem; font-size: 0.88rem; color: var(--ihya-text-light); }
+        .tally-fallback a { color: var(--ihya-green); font-weight: 500; }
+
+        /* Footer */
+        footer { background: var(--ihya-green-dark); color: var(--ihya-white); padding: 3rem 4%; text-align: center; }
+        .footer-logo-img { height: 60px; margin-bottom: 1rem; filter: brightness(0) invert(1); opacity: 0.9; }
+        footer p { opacity: 0.7; font-size: 0.9rem; }
+
+        @media (max-width: 768px) {
+            .mobile-menu-btn { display: flex; }
+            .nav-links { position: fixed; top: 0; right: -100%; width: 80%; max-width: 350px; height: 100vh; background: var(--ihya-cream); flex-direction: column; justify-content: center; gap: 2rem; transition: right 0.3s ease; box-shadow: -4px 0 20px rgba(0,0,0,0.1); }
+            .nav-links.active { right: 0; }
+            .form-wrapper { padding: 1.5rem 1rem; }
+            .donation-modal-content { width: 95%; height: 90vh; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Donation Modal -->
+    <div class="donation-modal" id="donationModal">
+        <div class="donation-modal-content">
+            <div class="donation-modal-header">
+                <h3>Support IHYA NYC</h3>
+                <button class="modal-close" id="closeModal" aria-label="Close">&times;</button>
+            </div>
+            <iframe src="https://www.launchgood.com/v4/campaign/reviving_community_in_nyc_with_ihya" title="LaunchGood Donation" id="donationFrame"></iframe>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="index.html" class="logo"><img src="ihya-logo.png" alt="IHYA NYC Logo"></a>
+        <div class="nav-links" id="navLinks">
+            <a href="about.html">About</a>
+            <a href="index.html#events">Events</a>
+            <a href="/links">Links</a>
+            <a href="index.html#subscribe">Stay Connected</a>
+            <button class="sustain-btn" onclick="openDonationModal()">Sustain</button>
+        </div>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+
+    <!-- Hero -->
+    <header class="page-hero">
+        <span class="page-hero-badge">Build With Us</span>
+        <h1>Volunteer With IHYA NYC</h1>
+        <p>Help create meaningful spaces for Muslim young professionals in New York City to reconnect with faith, purpose, and community.</p>
+        <a href="#roles" class="hero-cta-btn">Explore Open Roles</a>
+    </header>
+
+    <!-- Open Roles Section -->
+    <section id="roles">
+        <div class="section-header">
+            <h2>Open Volunteer Roles</h2>
+            <p>All positions are unpaid volunteer roles built around working professionals' schedules. Select a role below to apply.</p>
+        </div>
+        <div class="roles-grid" id="rolesGrid"></div>
+    </section>
+
+    <!-- Application Form Section -->
+    <section id="apply">
+        <div class="section-header">
+            <h2>Submit Your Application</h2>
+            <p>Fill out the form below and attach your resume or portfolio. Our team reviews applications on a rolling basis.</p>
+        </div>
+        <div class="form-wrapper">
+            <div class="selected-role-banner" id="selectedRoleBanner">
+                <span>Applying for: <strong id="selectedRoleText"></strong></span>
+                <button type="button" class="clear-role-btn" onclick="clearSelectedRole()">Clear selection</button>
+            </div>
+
+            <iframe
+                id="tallyFrame"
+                data-tally-src="https://tally.so/embed/Gelb6j?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
+                loading="lazy"
+                width="100%"
+                height="650"
+                frameborder="0"
+                marginheight="0"
+                marginwidth="0"
+                title="IHYA NYC Volunteer Application">
+            </iframe>
+
+            <p class="tally-fallback">
+                Trouble viewing the form? <a href="https://tally.so/r/Gelb6j" target="_blank" rel="noopener" id="directFormLink">Open the application in a new tab</a>.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <img src="ihya-logo.png" alt="IHYA NYC" class="footer-logo-img">
+        <p>A space for young professionals to reconnect with faith, purpose, and each other.</p>
+        <p style="margin-top:1.5rem;">© 2026 IHYA NYC. All rights reserved.</p>
+    </footer>
+
+    <script>
+        /* =====================================================================
+           HOW TO UPDATE ROLES:
+           Add, edit, or delete objects in the ROLES list below.
+           - badge: Short tag at the top of the card
+           - isOpenPitch: Set to true to highlight the "Open Role" card in gold
+           - title: Role title (also passed to Tally as ?role=...)
+           - commitment: Weekly hours & location format
+           - compensation: Compensation note
+           - summary: Main paragraph describing the role
+           - highlightsTitle: Optional heading above bullet points (leave "" to hide)
+           - highlights: List of bullet points (supports <strong>bold lead-ins</strong>)
+           ===================================================================== */
+        const TALLY_FORM_ID = "Gelb6j";
+
+        const ROLES = [
+            {
+                badge: "Media & Content",
+                isOpenPitch: false,
+                title: "Short-Form Content & Digital Media Lead",
+                commitment: "5–10 hours/week (Flexible / Remote with occasional NYC event filming)",
+                compensation: "Unpaid Volunteer Leadership Role",
+                summary: "We’re looking for a creative storyteller to turn IHYA NYC’s lectures, panels, and community moments into scroll-stopping short-form video content. You’ll take long-form recordings and raw event footage and distill the sharpest insights into Reels, TikToks, and YouTube Shorts that reach young professionals across New York City.",
+                highlightsTitle: "",
+                highlights: []
+            },
+            {
+                badge: "Events & Community",
+                isOpenPitch: false,
+                title: "Community Experience & Events Coordinator",
+                commitment: "5–10 hours/week (Hybrid — Remote planning + In-person NYC events)",
+                compensation: "Unpaid Volunteer Leadership Role",
+                summary: "IHYA NYC thrives on bringing young professionals together in real life—from rock climbing and sports nights to career panels and networking mixers. We’re looking for an organized, people-first builder to plan, coordinate, and run our monthly socials and flagship gatherings from concept to wrap-up.",
+                highlightsTitle: "What You’ll Do",
+                highlights: [
+                    "<strong>End-to-End Event Execution:</strong> Own event logistics including venue scouting, vendor outreach, ticketing/RSVP tracking, and day-of run-of-show.",
+                    "<strong>Curate Engaging Experiences:</strong> Pitch and design fresh social, wellness, and professional development formats tailored to NYC young adults.",
+                    "<strong>Manage Community Flow:</strong> Welcome attendees, foster introductions, and ensure every event feels warm, structured, and seamless.",
+                    "<strong>Coordinate with Marketing:</strong> Share event details, timelines, and visual needs early so promotions run smoothly."
+                ]
+            },
+            {
+                badge: "Open Role",
+                isOpenPitch: true,
+                title: "Open Role: Tell Us What You Can Do",
+                commitment: "Flexible (Project-based or 5–10 hours/week)",
+                compensation: "Unpaid Volunteer Role",
+                summary: "Don’t see a specific seat that matches your background, but want to build with IHYA NYC? We’re always looking for proactive people with skills we haven’t even listed yet—whether your strength is partnerships, fundraising/grants, photography, web development, operations, or community outreach.",
+                highlightsTitle: "",
+                highlights: []
+            }
+        ];
+
+        // Render Role Cards
+        function renderRoles() {
+            const grid = document.getElementById("rolesGrid");
+            grid.innerHTML = ROLES.map((role, index) => {
+                const bulletsHtml = role.highlights && role.highlights.length > 0
+                    ? `
+                        ${role.highlightsTitle ? `<div class="role-bullets-title">${role.highlightsTitle}</div>` : ""}
+                        <ul class="role-bullets">
+                            ${role.highlights.map(item => `<li>${item}</li>`).join("")}
+                        </ul>
+                    `
+                    : "";
+
+                return `
+                    <article class="role-card ${role.isOpenPitch ? "open-pitch" : ""}">
+                        <div>
+                            <div class="role-badges">
+                                <span class="role-badge ${role.isOpenPitch ? "gold" : ""}">${role.badge}</span>
+                            </div>
+                            <h3>${role.title}</h3>
+                            <div class="role-meta">
+                                <div><strong>Commitment:</strong> ${role.commitment}</div>
+                                <div><strong>Compensation:</strong> ${role.compensation}</div>
+                            </div>
+                            <p class="role-summary">${role.summary}</p>
+                            ${bulletsHtml}
+                        </div>
+                        <button type="button" class="apply-role-btn" onclick="selectRoleAndScroll(${index})">
+                            Apply for This Role
+                        </button>
+                    </article>
+                `;
+            }).join("");
+        }
+
+        // Pre-fill Tally form with selected role & scroll down
+        function selectRoleAndScroll(index) {
+            const roleTitle = ROLES[index].title;
+            const encodedRole = encodeURIComponent(roleTitle);
+
+            const banner = document.getElementById("selectedRoleBanner");
+            const bannerText = document.getElementById("selectedRoleText");
+            bannerText.textContent = roleTitle;
+            banner.classList.add("active");
+
+            const embedUrl = `https://tally.so/embed/${TALLY_FORM_ID}?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1&role=${encodedRole}`;
+            const tallyFrame = document.getElementById("tallyFrame");
+            tallyFrame.setAttribute("data-tally-src", embedUrl);
+            tallyFrame.src = embedUrl;
+
+            document.getElementById("directFormLink").href = `https://tally.so/r/${TALLY_FORM_ID}?role=${encodedRole}`;
+            document.getElementById("apply").scrollIntoView({ behavior: "smooth" });
+        }
+
+        function clearSelectedRole() {
+            document.getElementById("selectedRoleBanner").classList.remove("active");
+            const defaultEmbedUrl = `https://tally.so/embed/${TALLY_FORM_ID}?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1`;
+            const tallyFrame = document.getElementById("tallyFrame");
+            tallyFrame.setAttribute("data-tally-src", defaultEmbedUrl);
+            tallyFrame.src = defaultEmbedUrl;
+            document.getElementById("directFormLink").href = `https://tally.so/r/${TALLY_FORM_ID}`;
+        }
+
+        // Initialize roles and Tally embed
+        renderRoles();
+        if (typeof Tally !== "undefined") {
+            Tally.loadEmbeds();
+        }
+
+        // Donation Modal
+        function openDonationModal() {
+            document.getElementById('donationModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        function closeDonationModal() {
+            document.getElementById('donationModal').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+        document.getElementById('closeModal').addEventListener('click', closeDonationModal);
+        document.getElementById('donationModal').addEventListener('click', function(e) {
+            if (e.target === this) closeDonationModal();
+        });
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') closeDonationModal();
+        });
+
+        // Mobile Menu & Scroll Navbar
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 40) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+        const mobileOverlay = document.getElementById('mobileOverlay');
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            mobileMenuBtn.classList.toggle('active');
+            mobileOverlay.classList.toggle('active');
+        });
+        mobileOverlay.addEventListener('click', () => {
+            navLinks.classList.remove('active');
+            mobileMenuBtn.classList.remove('active');
+            mobileOverlay.classList.remove('active');
+        });
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                mobileMenuBtn.classList.remove('active');
+                mobileOverlay.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
