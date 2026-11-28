@@ -106,7 +106,7 @@
 
         /* Roles Grid */
         #roles { background: var(--ihya-cream); }
-        .roles-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem; max-width: 1240px; margin: 0 auto; align-items: stretch; }
+        .roles-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 2rem; max-width: 1280px; margin: 0 auto; align-items: stretch; }
         .role-card { background: var(--ihya-white); border-radius: 18px; padding: 2.25rem; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(0,0,0,0.05); border: 1px solid rgba(232, 226, 217, 0.8); transition: all 0.3s ease; }
         .role-card:hover { transform: translateY(-5px); box-shadow: 0 14px 35px rgba(0,0,0,0.09); }
         .role-card.open-pitch { background: linear-gradient(to bottom, #FFFFFF 0%, #FBF9F5 100%); border: 1px solid rgba(184, 160, 74, 0.45); }
@@ -115,18 +115,21 @@
         .role-badge { display: inline-block; padding: 0.25rem 0.75rem; border-radius: 50px; font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; background: rgba(27,94,65,0.1); color: var(--ihya-green); }
         .role-badge.gold { background: rgba(184,160,74,0.16); color: #8C7628; }
 
-        .role-card h3 { font-size: 1.6rem; color: var(--ihya-green-dark); margin-bottom: 1rem; }
-        .role-meta { background: var(--ihya-cream); border-radius: 12px; padding: 0.9rem 1.1rem; margin-bottom: 1.25rem; font-size: 0.88rem; color: var(--ihya-text); display: flex; flex-direction: column; gap: 0.35rem; }
+        .role-card h3 { font-size: 1.65rem; color: var(--ihya-green-dark); margin-bottom: 1rem; }
+        .role-meta { background: var(--ihya-cream); border-radius: 12px; padding: 0.9rem 1.1rem; margin-bottom: 1.35rem; font-size: 0.88rem; color: var(--ihya-text); display: flex; flex-direction: column; gap: 0.35rem; }
         .role-meta strong { color: var(--ihya-green-dark); font-weight: 600; }
 
-        .role-summary { color: var(--ihya-text-light); font-size: 0.96rem; margin-bottom: 1.25rem; }
-        .role-bullets-title { font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ihya-green-dark); margin-bottom: 0.6rem; }
-        .role-bullets { list-style: none; margin-bottom: 1.75rem; display: flex; flex-direction: column; gap: 0.6rem; }
-        .role-bullets li { position: relative; padding-left: 1.25rem; font-size: 0.92rem; color: var(--ihya-text-light); }
+        .role-section-block { margin-bottom: 1.35rem; }
+        .role-section-title { font-size: 0.82rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ihya-green-dark); margin-bottom: 0.5rem; }
+        .role-summary { color: var(--ihya-text-light); font-size: 0.95rem; }
+
+        .role-bullets { list-style: none; display: flex; flex-direction: column; gap: 0.55rem; }
+        .role-bullets li { position: relative; padding-left: 1.2rem; font-size: 0.91rem; color: var(--ihya-text-light); line-height: 1.5; }
         .role-bullets li::before { content: "•"; position: absolute; left: 0; color: var(--ihya-green); font-weight: bold; font-size: 1.1rem; line-height: 1.3; }
         .role-bullets li strong { color: var(--ihya-text); font-weight: 600; }
 
-        .apply-role-btn { width: 100%; background: var(--ihya-green); color: var(--ihya-white); border: none; padding: 0.95rem 1.5rem; border-radius: 50px; font-family: 'DM Sans', sans-serif; font-size: 0.95rem; font-weight: 500; cursor: pointer; transition: all 0.25s ease; text-align: center; text-decoration: none; display: inline-block; margin-top: auto; }
+        .role-card-footer { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--ihya-sand); }
+        .apply-role-btn { width: 100%; background: var(--ihya-green); color: var(--ihya-white); border: none; padding: 0.95rem 1.5rem; border-radius: 50px; font-family: 'DM Sans', sans-serif; font-size: 0.95rem; font-weight: 500; cursor: pointer; transition: all 0.25s ease; text-align: center; text-decoration: none; display: inline-block; }
         .apply-role-btn:hover { background: var(--ihya-green-dark); transform: translateY(-2px); box-shadow: 0 6px 18px rgba(27,94,65,0.25); }
 
         /* Application Embed Section */
@@ -147,6 +150,7 @@
             .mobile-menu-btn { display: flex; }
             .nav-links { position: fixed; top: 0; right: -100%; width: 80%; max-width: 350px; height: 100vh; background: var(--ihya-cream); flex-direction: column; justify-content: center; gap: 2rem; transition: right 0.3s ease; box-shadow: -4px 0 20px rgba(0,0,0,0.1); }
             .nav-links.active { right: 0; }
+            .roles-grid { grid-template-columns: 1fr; }
             .form-wrapper { padding: 1.5rem 1rem; }
             .donation-modal-content { width: 95%; height: 90vh; }
         }
@@ -239,14 +243,14 @@
         /* =====================================================================
            HOW TO UPDATE ROLES:
            Add, edit, or delete objects in the ROLES list below.
-           - badge: Short tag at the top of the card
-           - isOpenPitch: Set to true to highlight the "Open Role" card in gold
+           Each role has:
+           - badge: Short category tag at the top of the card
+           - isOpenPitch: true for gold highlight on the Open Role card
            - title: Role title (also passed to Tally as ?role=...)
            - commitment: Weekly hours & location format
            - compensation: Compensation note
-           - summary: Main paragraph describing the role
-           - highlightsTitle: Optional heading above bullet points (leave "" to hide)
-           - highlights: List of bullet points (supports <strong>bold lead-ins</strong>)
+           - about: Main paragraph under "About the Role"
+           - sections: Array of { heading, items } bullet lists
            ===================================================================== */
         const TALLY_FORM_ID = "Gelb6j";
 
@@ -257,9 +261,34 @@
                 title: "Short-Form Content & Digital Media Lead",
                 commitment: "5–10 hours/week (Flexible / Remote with occasional NYC event filming)",
                 compensation: "Unpaid Volunteer Leadership Role",
-                summary: "We’re looking for a creative storyteller to turn IHYA NYC’s lectures, panels, and community moments into scroll-stopping short-form video content. You’ll take long-form recordings and raw event footage and distill the sharpest insights into Reels, TikToks, and YouTube Shorts that reach young professionals across New York City.",
-                highlightsTitle: "",
-                highlights: []
+                about: "We’re looking for a creative storyteller to turn IHYA NYC’s lectures, panels, and community moments into scroll-stopping short-form video content. You’ll take long-form recordings and raw event footage and distill the sharpest insights into Reels, TikToks, and YouTube Shorts that reach young professionals across New York City.",
+                sections: [
+                    {
+                        heading: "What You’ll Do",
+                        items: [
+                            "<strong>Clip & Edit Lecture Snippets:</strong> Review recorded talks and panels to identify high-impact 30–60 second moments, then edit them with clean captions, pacing, and hooks.",
+                            "<strong>Capture Live Moments:</strong> Coordinate occasional on-site filming at NYC events and socials to capture authentic community energy.",
+                            "<strong>Grow Digital Reach:</strong> Manage our short-form posting calendar across Instagram, TikTok, and YouTube Shorts, testing formats and hooks to boost engagement.",
+                            "<strong>Collaborate on Campaigns:</strong> Work alongside the core board to promote upcoming networking nights, socials, and educational series."
+                        ]
+                    },
+                    {
+                        heading: "Who You Are",
+                        items: [
+                            "Proficient in CapCut, Premiere Pro, Final Cut, or similar mobile/desktop editing tools.",
+                            "Understand pacing, retention hooks, and clean subtitle styling for vertical video.",
+                            "Organized, self-directed, and able to commit 5–10 hours a week consistently."
+                        ]
+                    },
+                    {
+                        heading: "Why Join IHYA NYC",
+                        items: [
+                            "Full creative ownership over the video voice of a growing NYC 501(c)(3) nonprofit.",
+                            "Build a public portfolio of high-performing short-form content and digital campaigns.",
+                            "Direct collaboration with an ambitious network of NYC young professionals, founders, and speakers."
+                        ]
+                    }
+                ]
             },
             {
                 badge: "Events & Community",
@@ -267,13 +296,33 @@
                 title: "Community Experience & Events Coordinator",
                 commitment: "5–10 hours/week (Hybrid — Remote planning + In-person NYC events)",
                 compensation: "Unpaid Volunteer Leadership Role",
-                summary: "IHYA NYC thrives on bringing young professionals together in real life—from rock climbing and sports nights to career panels and networking mixers. We’re looking for an organized, people-first builder to plan, coordinate, and run our monthly socials and flagship gatherings from concept to wrap-up.",
-                highlightsTitle: "What You’ll Do",
-                highlights: [
-                    "<strong>End-to-End Event Execution:</strong> Own event logistics including venue scouting, vendor outreach, ticketing/RSVP tracking, and day-of run-of-show.",
-                    "<strong>Curate Engaging Experiences:</strong> Pitch and design fresh social, wellness, and professional development formats tailored to NYC young adults.",
-                    "<strong>Manage Community Flow:</strong> Welcome attendees, foster introductions, and ensure every event feels warm, structured, and seamless.",
-                    "<strong>Coordinate with Marketing:</strong> Share event details, timelines, and visual needs early so promotions run smoothly."
+                about: "IHYA NYC thrives on bringing young professionals together in real life—from rock climbing and sports nights to career panels and networking mixers. We’re looking for an organized, people-first builder to plan, coordinate, and run our monthly socials and flagship gatherings from concept to wrap-up.",
+                sections: [
+                    {
+                        heading: "What You’ll Do",
+                        items: [
+                            "<strong>End-to-End Event Execution:</strong> Own event logistics including venue scouting, vendor outreach, ticketing/RSVP tracking, and day-of run-of-show.",
+                            "<strong>Curate Engaging Experiences:</strong> Pitch and design fresh social, wellness, and professional development formats tailored to NYC young adults.",
+                            "<strong>Manage Community Flow:</strong> Welcome attendees, foster introductions, and ensure every event feels warm, structured, and seamless.",
+                            "<strong>Coordinate with Marketing:</strong> Share event details, timelines, and visual needs early so promotions run smoothly."
+                        ]
+                    },
+                    {
+                        heading: "Who You Are",
+                        items: [
+                            "Based in or easily commuting to NYC, with availability to attend the events you help organize.",
+                            "Detail-oriented problem solver who stays calm on event day and enjoys hosting people.",
+                            "Comfortable managing spreadsheets, timelines, and vendor communications for 5–10 hours/week."
+                        ]
+                    },
+                    {
+                        heading: "Why Join IHYA NYC",
+                        items: [
+                            "Hands-on leadership experience producing live events in New York City.",
+                            "Expand your personal and professional network across healthcare, tech, finance, and entrepreneurship.",
+                            "Shape the culture and community experience of a registered NYC nonprofit."
+                        ]
+                    }
                 ]
             },
             {
@@ -282,9 +331,35 @@
                 title: "Open Role: Tell Us What You Can Do",
                 commitment: "Flexible (Project-based or 5–10 hours/week)",
                 compensation: "Unpaid Volunteer Role",
-                summary: "Don’t see a specific seat that matches your background, but want to build with IHYA NYC? We’re always looking for proactive people with skills we haven’t even listed yet—whether your strength is partnerships, fundraising/grants, photography, web development, operations, or community outreach.",
-                highlightsTitle: "",
-                highlights: []
+                about: "Don’t see a specific seat that matches your background, but want to build with IHYA NYC? We’re always looking for proactive people with skills we haven’t even listed yet. Whether your strength is partnerships, fundraising/grants, photography, web development, operations, or community outreach—pitch us how you want to contribute.",
+                sections: [
+                    {
+                        heading: "How It Works",
+                        items: [
+                            "Submit your resume or portfolio along with a short pitch on the specific skill set or project you’d like to own.",
+                            "If there’s a strong alignment with our upcoming initiatives, we’ll pair you with a board lead to scope a defined role or project around your strengths.",
+                            "Even if timing isn’t immediate, you’ll be first on our radar as new initiatives launch."
+                        ]
+                    },
+                    {
+                        heading: "Ideas We Love Hearing About",
+                        items: [
+                            "Event photography & videography",
+                            "Corporate sponsorships, partnerships & grant research",
+                            "Web design, frontend development & analytics",
+                            "Community partnerships & campus/young-professional outreach",
+                            "Operations, finance & nonprofit administration"
+                        ]
+                    },
+                    {
+                        heading: "Why Join IHYA NYC",
+                        items: [
+                            "Carve out a role tailored to your exact strengths and career goals.",
+                            "Gain real startup-style nonprofit execution experience without red tape.",
+                            "Join a tight-knit team building meaningful spaces for young professionals in NYC."
+                        ]
+                    }
+                ]
             }
         ];
 
@@ -292,14 +367,14 @@
         function renderRoles() {
             const grid = document.getElementById("rolesGrid");
             grid.innerHTML = ROLES.map((role, index) => {
-                const bulletsHtml = role.highlights && role.highlights.length > 0
-                    ? `
-                        ${role.highlightsTitle ? `<div class="role-bullets-title">${role.highlightsTitle}</div>` : ""}
+                const sectionsHtml = (role.sections || []).map(sec => `
+                    <div class="role-section-block">
+                        <div class="role-section-title">${sec.heading}</div>
                         <ul class="role-bullets">
-                            ${role.highlights.map(item => `<li>${item}</li>`).join("")}
+                            ${sec.items.map(item => `<li>${item}</li>`).join("")}
                         </ul>
-                    `
-                    : "";
+                    </div>
+                `).join("");
 
                 return `
                     <article class="role-card ${role.isOpenPitch ? "open-pitch" : ""}">
@@ -312,12 +387,17 @@
                                 <div><strong>Commitment:</strong> ${role.commitment}</div>
                                 <div><strong>Compensation:</strong> ${role.compensation}</div>
                             </div>
-                            <p class="role-summary">${role.summary}</p>
-                            ${bulletsHtml}
+                            <div class="role-section-block">
+                                <div class="role-section-title">About the Role</div>
+                                <p class="role-summary">${role.about}</p>
+                            </div>
+                            ${sectionsHtml}
                         </div>
-                        <button type="button" class="apply-role-btn" onclick="selectRoleAndScroll(${index})">
-                            Apply for This Role
-                        </button>
+                        <div class="role-card-footer">
+                            <button type="button" class="apply-role-btn" onclick="selectRoleAndScroll(${index})">
+                                Apply for This Role
+                            </button>
+                        </div>
                     </article>
                 `;
             }).join("");
