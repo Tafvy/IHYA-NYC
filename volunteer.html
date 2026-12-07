@@ -13,15 +13,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Volunteer with IHYA NYC — Join Our Team | Muslim Professionals NYC</title>
-    <meta name="description" content="Join the volunteer leadership team at IHYA NYC. Help build community, plan events, and create content for Muslim young professionals in New York City.">
+    <title>Volunteer with IHYA NYC — Join Our Core Team Squads | Muslim Professionals NYC</title>
+    <meta name="description" content="Join the volunteer Core Team Squads at IHYA NYC. Explore open volunteer roles across Marketing, Community Events, Socials, Halaqas, Fundraising, and Islamic Sciences.">
     <meta name="keywords" content="Volunteer IHYA NYC, Muslim professionals NYC volunteer, Muslim community Queens volunteer, Islamic nonprofit NYC volunteer">
     <meta name="author" content="IHYA NYC">
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://ihyanyc.org/volunteer">
-    <meta property="og:title" content="Volunteer with IHYA NYC — Join Our Team">
-    <meta property="og:description" content="Help build spaces for faith, connection, and community for Muslim professionals in New York City. Explore open volunteer roles.">
+    <meta property="og:title" content="Volunteer with IHYA NYC — Join Our Core Team">
+    <meta property="og:description" content="Help build spaces for faith, connection, and community for Muslim young professionals (ages 22+) in New York City. Explore open squad roles.">
     <meta property="og:image" content="https://ihyanyc.org/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -29,8 +29,8 @@
 
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://ihyanyc.org/volunteer">
-    <meta property="twitter:title" content="Volunteer with IHYA NYC — Join Our Team">
-    <meta property="twitter:description" content="Help build spaces for faith, connection, and community for Muslim professionals in New York City.">
+    <meta property="twitter:title" content="Volunteer with IHYA NYC — Join Our Core Team">
+    <meta property="twitter:description" content="Help build spaces for faith, connection, and community for Muslim young professionals (ages 22+) in New York City.">
     <meta property="twitter:image" content="https://ihyanyc.org/og-image.jpg">
 
     <link rel="canonical" href="https://ihyanyc.org/volunteer">
@@ -56,6 +56,7 @@
             --ihya-text: #2C2C2C;
             --ihya-text-light: #5A5A5A;
             --ihya-white: #FFFFFF;
+            --nav-height: 76px;
         }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         html { scroll-behavior: smooth; }
@@ -63,14 +64,14 @@
         h1, h2, h3 { font-family: 'Cormorant Garamond', serif; font-weight: 500; line-height: 1.2; }
 
         /* Navigation */
-        nav { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; padding: 1rem 4%; display: flex; justify-content: space-between; align-items: center; background: rgba(248, 245, 240, 0.95); backdrop-filter: blur(10px); transition: all 0.3s ease; }
-        nav.scrolled { padding: 0.6rem 4%; box-shadow: 0 2px 20px rgba(0,0,0,0.08); }
-        .logo img { height: 55px; transition: all 0.3s ease; }
-        nav.scrolled .logo img { height: 45px; }
+        nav { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; padding: 1rem 4%; display: flex; justify-content: space-between; align-items: center; background: rgba(248, 245, 240, 0.97); backdrop-filter: blur(10px); transition: all 0.3s ease; border-bottom: 1px solid rgba(232, 226, 217, 0.5); }
+        nav.scrolled { padding: 0.65rem 4%; box-shadow: 0 2px 20px rgba(0,0,0,0.06); }
+        .logo img { height: 52px; transition: all 0.3s ease; display: block; }
+        nav.scrolled .logo img { height: 42px; }
         .nav-links { display: flex; gap: 2.5rem; align-items: center; }
         .nav-links a { text-decoration: none; color: var(--ihya-text); font-size: 0.9rem; font-weight: 500; transition: color 0.3s ease; }
         .nav-links a:hover { color: var(--ihya-green); }
-        .sustain-btn { background: var(--ihya-green) !important; color: var(--ihya-white) !important; padding: 0.75rem 1.75rem; border-radius: 50px; box-shadow: 0 4px 15px rgba(27, 94, 65, 0.3); border: none; cursor: pointer; font-family: inherit; font-size: 0.9rem; font-weight: 500; transition: all 0.3s ease; }
+        .sustain-btn { background: var(--ihya-green) !important; color: var(--ihya-white) !important; padding: 0.7rem 1.65rem; border-radius: 50px; box-shadow: 0 4px 15px rgba(27, 94, 65, 0.25); border: none; cursor: pointer; font-family: inherit; font-size: 0.9rem; font-weight: 500; transition: all 0.3s ease; }
         .sustain-btn:hover { background: var(--ihya-green-dark) !important; transform: translateY(-2px); }
         .mobile-menu-btn { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; z-index: 1001; }
         .mobile-menu-btn span { width: 25px; height: 2px; background: var(--ihya-text); transition: all 0.3s ease; }
@@ -91,72 +92,145 @@
         .donation-modal iframe { width: 100%; height: calc(100% - 60px); border: none; }
 
         /* Page Header */
-        .page-hero { padding: 9rem 4% 4.5rem; background: linear-gradient(135deg, var(--ihya-green-dark) 0%, var(--ihya-green) 100%); color: var(--ihya-white); text-align: center; }
-        .page-hero-badge { display: inline-block; padding: 0.35rem 1rem; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.25); border-radius: 50px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 1.25rem; }
-        .page-hero h1 { font-size: clamp(2.4rem, 5vw, 3.8rem); margin-bottom: 1.25rem; }
-        .page-hero p { font-size: 1.15rem; color: var(--ihya-cream); max-width: 680px; margin: 0 auto 2rem; opacity: 0.95; }
-        .hero-cta-btn { display: inline-block; background: var(--ihya-white); color: var(--ihya-green-dark); padding: 0.95rem 2.25rem; border-radius: 50px; text-decoration: none; font-weight: 600; transition: all 0.3s ease; box-shadow: 0 4px 20px rgba(0,0,0,0.15); }
+        .page-hero { padding: 8rem 4% 3.75rem; background: linear-gradient(135deg, var(--ihya-green-dark) 0%, var(--ihya-green) 100%); color: var(--ihya-white); text-align: center; }
+        .page-hero-badge { display: inline-block; padding: 0.35rem 1rem; background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.25); border-radius: 50px; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 1rem; }
+        .page-hero h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); margin-bottom: 1rem; }
+        .page-hero-sub { font-size: 1.08rem; color: var(--ihya-cream); max-width: 680px; margin: 0 auto 1.25rem; opacity: 0.95; }
+        .niyyah-note { max-width: 660px; margin: 0 auto 1.75rem; padding: 0.8rem 1.25rem; background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(184, 160, 74, 0.45); border-radius: 12px; font-size: 0.9rem; color: #F5EEDB; line-height: 1.5; }
+        .niyyah-note strong { color: #FFFFFF; font-weight: 600; }
+        .hero-actions { display: flex; justify-content: center; gap: 0.85rem; flex-wrap: wrap; }
+        .hero-cta-btn { display: inline-block; background: var(--ihya-white); color: var(--ihya-green-dark); padding: 0.85rem 2rem; border-radius: 50px; text-decoration: none; font-weight: 600; font-size: 0.95rem; transition: all 0.25s ease; box-shadow: 0 4px 20px rgba(0,0,0,0.15); }
         .hero-cta-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(0,0,0,0.22); }
+        .hero-secondary-btn { display: inline-block; background: transparent; color: var(--ihya-white); border: 1px solid rgba(255,255,255,0.45); padding: 0.85rem 1.85rem; border-radius: 50px; text-decoration: none; font-weight: 500; font-size: 0.95rem; transition: all 0.25s ease; }
+        .hero-secondary-btn:hover { background: rgba(255,255,255,0.12); border-color: var(--ihya-white); }
 
-        /* Sections */
-        section { padding: 4.5rem 4%; }
-        .section-header { text-align: center; max-width: 720px; margin: 0 auto 3rem; }
-        .section-header h2 { font-size: clamp(2rem, 4vw, 2.8rem); color: var(--ihya-green-dark); margin-bottom: 0.75rem; }
-        .section-header p { color: var(--ihya-text-light); font-size: 1.05rem; }
+        /* Sticky Quick-Jump Directory Bar */
+        .jump-bar { position: sticky; top: 68px; z-index: 900; background: rgba(255, 255, 255, 0.97); backdrop-filter: blur(10px); border-bottom: 1px solid var(--ihya-sand); box-shadow: 0 4px 16px rgba(0,0,0,0.04); padding: 0.7rem 4%; }
+        .jump-bar-inner { max-width: 960px; margin: 0 auto; display: flex; align-items: center; gap: 0.55rem; overflow-x: auto; scrollbar-width: none; -ms-overflow-style: none; }
+        .jump-bar-inner::-webkit-scrollbar { display: none; }
+        .jump-label { font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ihya-text-light); white-space: nowrap; margin-right: 0.25rem; }
+        .jump-pill { flex: 0 0 auto; padding: 0.45rem 0.95rem; border-radius: 50px; border: 1px solid var(--ihya-sand); background: var(--ihya-cream); color: var(--ihya-text); font-family: 'DM Sans', sans-serif; font-size: 0.85rem; font-weight: 500; text-decoration: none; cursor: pointer; transition: all 0.2s ease; white-space: nowrap; }
+        .jump-pill:hover { border-color: var(--ihya-green); color: var(--ihya-green); }
+        .jump-pill.active { background: var(--ihya-green); color: var(--ihya-white); border-color: var(--ihya-green); }
 
-        /* Roles Grid */
-        #roles { background: var(--ihya-cream); }
-        .roles-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 2rem; max-width: 1280px; margin: 0 auto; align-items: stretch; }
-        .role-card { background: var(--ihya-white); border-radius: 18px; padding: 2.25rem; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(0,0,0,0.05); border: 1px solid rgba(232, 226, 217, 0.8); transition: all 0.3s ease; }
-        .role-card:hover { transform: translateY(-5px); box-shadow: 0 14px 35px rgba(0,0,0,0.09); }
-        .role-card.open-pitch { background: linear-gradient(to bottom, #FFFFFF 0%, #FBF9F5 100%); border: 1px solid rgba(184, 160, 74, 0.45); }
+        /* Shared Squad Culture Strip */
+        .culture-strip { max-width: 840px; margin: 0 auto 2.5rem; background: var(--ihya-white); border: 1px solid var(--ihya-sand); border-radius: 16px; padding: 1.35rem 1.65rem; box-shadow: 0 4px 16px rgba(0,0,0,0.03); }
+        .culture-strip-title { font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.07em; color: var(--ihya-green); margin-bottom: 0.85rem; }
+        .culture-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+        .culture-item h4 { font-family: 'DM Sans', sans-serif; font-size: 0.92rem; font-weight: 600; color: var(--ihya-green-dark); margin-bottom: 0.2rem; }
+        .culture-item p { font-size: 0.84rem; color: var(--ihya-text-light); line-height: 1.45; }
 
-        .role-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
-        .role-badge { display: inline-block; padding: 0.25rem 0.75rem; border-radius: 50px; font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; background: rgba(27,94,65,0.1); color: var(--ihya-green); }
-        .role-badge.gold { background: rgba(184,160,74,0.16); color: #8C7628; }
+        /* Sections & Accordion Role Cards */
+        section { padding: 3.5rem 4%; }
+        #roles { background: var(--ihya-cream); padding-top: 2.5rem; }
+        .section-header { text-align: center; max-width: 720px; margin: 0 auto 2rem; }
+        .section-header h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); color: var(--ihya-green-dark); margin-bottom: 0.5rem; }
+        .section-header p { color: var(--ihya-text-light); font-size: 1rem; }
 
-        .role-card h3 { font-size: 1.65rem; color: var(--ihya-green-dark); margin-bottom: 1rem; }
-        .role-meta { background: var(--ihya-cream); border-radius: 12px; padding: 0.9rem 1.1rem; margin-bottom: 1.35rem; font-size: 0.88rem; color: var(--ihya-text); display: flex; flex-direction: column; gap: 0.35rem; }
-        .role-meta strong { color: var(--ihya-green-dark); font-weight: 600; }
+        .roles-list { display: flex; flex-direction: column; gap: 1.25rem; max-width: 840px; margin: 0 auto; }
+        .role-card { background: var(--ihya-white); border-radius: 18px; box-shadow: 0 4px 18px rgba(0,0,0,0.04); border: 1px solid rgba(232, 226, 217, 0.95); overflow: hidden; scroll-margin-top: 135px; transition: box-shadow 0.25s ease, border-color 0.25s ease; }
+        .role-card:hover { box-shadow: 0 10px 28px rgba(0,0,0,0.07); }
+        .role-card.is-open { border-color: rgba(27, 94, 65, 0.35); }
 
-        .role-section-block { margin-bottom: 1.35rem; }
-        .role-section-title { font-size: 0.82rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ihya-green-dark); margin-bottom: 0.5rem; }
-        .role-summary { color: var(--ihya-text-light); font-size: 0.95rem; }
+        /* Card Header (Clickable Accordion Toggle) */
+        .role-header { width: 100%; background: none; border: none; text-align: left; padding: 1.65rem 1.85rem; cursor: pointer; display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; font-family: inherit; }
+        .role-header-main { flex: 1; }
+        .role-badges { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 0.6rem; }
+        .role-badge { display: inline-block; padding: 0.24rem 0.72rem; border-radius: 50px; font-size: 0.74rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; background: rgba(27,94,65,0.1); color: var(--ihya-green); }
+        .role-badge.gold { background: rgba(184,160,74,0.16); color: #846E22; }
+        .role-header h3 { font-size: 1.65rem; color: var(--ihya-green-dark); margin-bottom: 0.4rem; }
+        .role-hook { font-size: 0.95rem; color: var(--ihya-text-light); line-height: 1.5; }
 
-        .role-bullets { list-style: none; display: flex; flex-direction: column; gap: 0.55rem; }
-        .role-bullets li { position: relative; padding-left: 1.2rem; font-size: 0.91rem; color: var(--ihya-text-light); line-height: 1.5; }
-        .role-bullets li::before { content: "•"; position: absolute; left: 0; color: var(--ihya-green); font-weight: bold; font-size: 1.1rem; line-height: 1.3; }
+        .role-toggle-icon { flex-shrink: 0; width: 34px; height: 34px; border-radius: 50%; background: var(--ihya-cream); border: 1px solid var(--ihya-sand); display: flex; align-items: center; justify-content: center; color: var(--ihya-green-dark); font-size: 1.2rem; font-weight: 500; transition: transform 0.25s ease, background 0.25s ease; margin-top: 0.25rem; }
+        .role-card.is-open .role-toggle-icon { transform: rotate(45deg); background: var(--ihya-green); color: var(--ihya-white); border-color: var(--ihya-green); }
+
+        /* Card Expandable Body */
+        .role-body { padding: 0 1.85rem 1.85rem; border-top: 1px solid var(--ihya-cream); display: none; }
+        .role-card.is-open .role-body { display: block; animation: fadeIn 0.22s ease; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
+
+        .role-section-block { margin-top: 1.25rem; }
+        .role-section-title { font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ihya-green); margin-bottom: 0.45rem; }
+        .role-summary { color: var(--ihya-text-light); font-size: 0.94rem; margin-bottom: 0.65rem; }
+        .role-summary:last-child { margin-bottom: 0; }
+
+        .role-bullets { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+        .role-bullets li { position: relative; padding-left: 1.2rem; font-size: 0.92rem; color: var(--ihya-text-light); line-height: 1.55; }
+        .role-bullets li::before { content: "•"; position: absolute; left: 0; color: var(--ihya-green); font-weight: bold; font-size: 1.1rem; line-height: 1.35; }
         .role-bullets li strong { color: var(--ihya-text); font-weight: 600; }
 
-        .role-card-footer { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--ihya-sand); }
-        .apply-role-btn { width: 100%; background: var(--ihya-green); color: var(--ihya-white); border: none; padding: 0.95rem 1.5rem; border-radius: 50px; font-family: 'DM Sans', sans-serif; font-size: 0.95rem; font-weight: 500; cursor: pointer; transition: all 0.25s ease; text-align: center; text-decoration: none; display: inline-block; }
+        .role-card-footer { margin-top: 1.5rem; padding-top: 1.15rem; border-top: 1px solid var(--ihya-sand); display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+        .back-top-link { font-size: 0.85rem; color: var(--ihya-text-light); text-decoration: none; font-weight: 500; }
+        .back-top-link:hover { color: var(--ihya-green); text-decoration: underline; }
+        .apply-role-btn { background: var(--ihya-green); color: var(--ihya-white); border: none; padding: 0.85rem 1.75rem; border-radius: 50px; font-family: 'DM Sans', sans-serif; font-size: 0.92rem; font-weight: 500; cursor: pointer; transition: all 0.25s ease; text-align: center; text-decoration: none; display: inline-block; }
         .apply-role-btn:hover { background: var(--ihya-green-dark); transform: translateY(-2px); box-shadow: 0 6px 18px rgba(27,94,65,0.25); }
 
         /* Application Embed Section */
-        #apply { background: var(--ihya-white); border-top: 1px solid var(--ihya-sand); }
-        .form-wrapper { max-width: 780px; margin: 0 auto; background: var(--ihya-cream); padding: 2.5rem 2rem; border-radius: 20px; box-shadow: 0 8px 30px rgba(0,0,0,0.05); border: 1px solid var(--ihya-sand); }
+        #apply { background: var(--ihya-white); border-top: 1px solid var(--ihya-sand); scroll-margin-top: 120px; }
+        .form-wrapper { max-width: 780px; margin: 0 auto; background: var(--ihya-cream); padding: 2.25rem 2rem; border-radius: 20px; box-shadow: 0 8px 30px rgba(0,0,0,0.05); border: 1px solid var(--ihya-sand); }
         .selected-role-banner { display: none; background: rgba(27,94,65,0.1); border: 1px solid rgba(27,94,65,0.25); color: var(--ihya-green-dark); padding: 0.85rem 1.25rem; border-radius: 12px; margin-bottom: 1.5rem; font-size: 0.95rem; justify-content: space-between; align-items: center; gap: 1rem; }
         .selected-role-banner.active { display: flex; }
         .clear-role-btn { background: none; border: none; color: var(--ihya-green); font-weight: 600; font-size: 0.85rem; cursor: pointer; text-decoration: underline; }
         .tally-fallback { text-align: center; margin-top: 1.25rem; font-size: 0.88rem; color: var(--ihya-text-light); }
         .tally-fallback a { color: var(--ihya-green); font-weight: 500; }
 
+        /* Mobile Sticky Apply Bar */
+        .mobile-sticky-cta { display: none; }
+
         /* Footer */
         footer { background: var(--ihya-green-dark); color: var(--ihya-white); padding: 3rem 4%; text-align: center; }
         .footer-logo-img { height: 60px; margin-bottom: 1rem; filter: brightness(0) invert(1); opacity: 0.9; }
-        footer p { opacity: 0.7; font-size: 0.9rem; }
+        footer p { opacity: 0.75; font-size: 0.9rem; }
 
         @media (max-width: 768px) {
             .mobile-menu-btn { display: flex; }
             .nav-links { position: fixed; top: 0; right: -100%; width: 80%; max-width: 350px; height: 100vh; background: var(--ihya-cream); flex-direction: column; justify-content: center; gap: 2rem; transition: right 0.3s ease; box-shadow: -4px 0 20px rgba(0,0,0,0.1); }
             .nav-links.active { right: 0; }
-            .roles-grid { grid-template-columns: 1fr; }
+            .page-hero { padding: 6.75rem 5% 2.75rem; }
+            .jump-bar { top: 62px; padding: 0.6rem 4%; }
+            .culture-grid { grid-template-columns: 1fr; gap: 0.9rem; }
+            .role-header { padding: 1.25rem 1.25rem; }
+            .role-header h3 { font-size: 1.4rem; }
+            .role-body { padding: 0 1.25rem 1.4rem; }
+            .role-card-footer { flex-direction: column-reverse; align-items: stretch; }
+            .apply-role-btn { width: 100%; }
+            .back-top-link { text-align: center; padding-top: 0.25rem; }
             .form-wrapper { padding: 1.5rem 1rem; }
             .donation-modal-content { width: 95%; height: 90vh; }
+
+            /* Fixed Bottom Apply CTA on Mobile */
+            .mobile-sticky-cta {
+                display: flex;
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                z-index: 950;
+                padding: 0.7rem 4%;
+                background: rgba(248, 245, 240, 0.96);
+                backdrop-filter: blur(10px);
+                border-top: 1px solid var(--ihya-sand);
+                box-shadow: 0 -4px 16px rgba(0,0,0,0.06);
+                justify-content: center;
+            }
+            .mobile-sticky-cta a {
+                width: 100%;
+                max-width: 480px;
+                background: var(--ihya-green);
+                color: var(--ihya-white);
+                text-align: center;
+                padding: 0.8rem 1.5rem;
+                border-radius: 50px;
+                text-decoration: none;
+                font-weight: 600;
+                font-size: 0.95rem;
+                box-shadow: 0 4px 12px rgba(27, 94, 65, 0.25);
+            }
+            footer { padding-bottom: 5.5rem; }
         }
     </style>
 </head>
-<body>
+<body id="top">
     <!-- Donation Modal -->
     <div class="donation-modal" id="donationModal">
         <div class="donation-modal-content">
@@ -187,26 +261,60 @@
 
     <!-- Hero -->
     <header class="page-hero">
-        <span class="page-hero-badge">Build With Us</span>
-        <h1>Volunteer With IHYA NYC</h1>
-        <p>Help create meaningful spaces for Muslim young professionals in New York City to reconnect with faith, purpose, and community.</p>
-        <a href="#roles" class="hero-cta-btn">Explore Open Roles</a>
+        <span class="page-hero-badge">Open Core Team Squad Positions • Ages 22+</span>
+        <h1>Join the Ihya Core Team</h1>
+        <p class="page-hero-sub">Ihya is an Islamic organization geared toward young professionals (ages 22+). Our core team is organized into focused squads that plan, promote, sustain, and lead programming across NYC.</p>
+        <div class="niyyah-note">
+            <strong>Please Note:</strong> All team members at Ihya are unpaid volunteers. This work is done solely for the sake of Allah, and there is no financial compensation for any role.
+        </div>
+        <div class="hero-actions">
+            <a href="#roles" class="hero-cta-btn">Explore Squads</a>
+            <a href="#apply" class="hero-secondary-btn">Apply Now</a>
+        </div>
     </header>
+
+    <!-- Sticky Quick-Jump Directory -->
+    <div class="jump-bar" aria-label="Jump to Squad Role">
+        <div class="jump-bar-inner" id="jumpBarInner">
+            <span class="jump-label">Jump to:</span>
+        </div>
+    </div>
 
     <!-- Open Roles Section -->
     <section id="roles">
         <div class="section-header">
-            <h2>Open Volunteer Roles</h2>
-            <p>All positions are unpaid volunteer roles built around working professionals' schedules. Select a role below to apply.</p>
+            <h2>Open Core Team Squads</h2>
+            <p>Select any position below to view responsibilities and apply through our single volunteer application.</p>
         </div>
-        <div class="roles-grid" id="rolesGrid"></div>
+
+        <!-- Shared Expectations & Culture -->
+        <div class="culture-strip">
+            <div class="culture-strip-title">Shared Expectations &amp; Squad Culture</div>
+            <div class="culture-grid">
+                <div class="culture-item">
+                    <h4>Audience &amp; Islamic Values</h4>
+                    <p>All content, events, and communications uphold authentic Islamic etiquette while resonating with young professionals (ages 22+).</p>
+                </div>
+                <div class="culture-item">
+                    <h4>Biweekly Squad Syncs</h4>
+                    <p>Attend biweekly squad meetings to align on upcoming initiatives, brainstorm ideas, and assign deliverables.</p>
+                </div>
+                <div class="culture-item">
+                    <h4>Reliable Execution</h4>
+                    <p>Complete assigned tasks outside of syncs on time so schedules, logistics, and announcements stay on track.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dynamic Role Cards -->
+        <div class="roles-list" id="rolesList"></div>
     </section>
 
     <!-- Application Form Section -->
     <section id="apply">
         <div class="section-header">
             <h2>Submit Your Application</h2>
-            <p>Fill out the form below and attach your resume or portfolio. Our team reviews applications on a rolling basis.</p>
+            <p>Select the squad(s) you're interested in below. Our team reviews applications on a rolling basis.</p>
         </div>
         <div class="form-wrapper">
             <div class="selected-role-banner" id="selectedRoleBanner">
@@ -232,6 +340,11 @@
         </div>
     </section>
 
+    <!-- Mobile Sticky Bottom CTA -->
+    <div class="mobile-sticky-cta" id="mobileStickyCta">
+        <a href="#apply">Apply to Join a Squad &rarr;</a>
+    </div>
+
     <!-- Footer -->
     <footer>
         <img src="ihya-logo.png" alt="IHYA NYC" class="footer-logo-img">
@@ -241,167 +354,218 @@
     </footer>
 
     <script>
-        /* =====================================================================
-           HOW TO UPDATE ROLES:
-           Add, edit, or delete objects in the ROLES list below.
-           Each role has:
-           - badge: Short category tag at the top of the card
-           - isOpenPitch: true for gold highlight on the Open Role card
-           - title: Role title (also passed to Tally as ?role=...)
-           - commitment: Weekly hours & location format
-           - compensation: Compensation note
-           - about: Main paragraph under "About the Role"
-           - sections: Array of { heading, items } bullet lists
-           ===================================================================== */
         const TALLY_FORM_ID = "Gelb6j";
 
         const ROLES = [
             {
-                badge: "Media & Content",
-                isOpenPitch: false,
-                title: "Short-Form Content & Digital Media Lead",
-                commitment: "5–10 hours/week (Flexible / Remote with occasional NYC event filming)",
-                compensation: "Unpaid Volunteer Leadership Role",
-                about: "We’re looking for a creative storyteller to turn IHYA NYC’s lectures, panels, and community moments into scroll-stopping short-form video content. You’ll take long-form recordings and raw event footage and distill the sharpest insights into Reels, TikToks, and YouTube Shorts that reach young professionals across New York City.",
-                sections: [
-                    {
-                        heading: "What You’ll Do",
-                        items: [
-                            "<strong>Clip & Edit Lecture Snippets:</strong> Review recorded talks and panels to identify high-impact 30–60 second moments, then edit them with clean captions, pacing, and hooks.",
-                            "<strong>Capture Live Moments:</strong> Coordinate occasional on-site filming at NYC events and socials to capture authentic community energy.",
-                            "<strong>Grow Digital Reach:</strong> Manage our short-form posting calendar across Instagram, TikTok, and YouTube Shorts, testing formats and hooks to boost engagement.",
-                            "<strong>Collaborate on Campaigns:</strong> Work alongside the core board to promote upcoming networking nights, socials, and educational series."
-                        ]
-                    },
-                    {
-                        heading: "Who You Are",
-                        items: [
-                            "Proficient in CapCut, Premiere Pro, Final Cut, or similar mobile/desktop editing tools.",
-                            "Understand pacing, retention hooks, and clean subtitle styling for vertical video.",
-                            "Organized, self-directed, and able to commit 5–10 hours a week consistently."
-                        ]
-                    },
-                    {
-                        heading: "Why Join IHYA NYC",
-                        items: [
-                            "Full creative ownership over the video voice of a growing NYC 501(c)(3) nonprofit.",
-                            "Build a public portfolio of high-performing short-form content and digital campaigns.",
-                            "Direct collaboration with an ambitious network of NYC young professionals, founders, and speakers."
-                        ]
-                    }
+                id: "marketing",
+                shortLabel: "Marketing",
+                squadBadge: "Marketing Squad",
+                isSplitSquad: false,
+                title: "Marketing Team Member",
+                primaryFocus: "Elevate Ihya's visual identity and promote events while capturing community energy.",
+                about: [
+                    "You will join a small, dedicated Marketing Squad within Ihya's core team. As a newly established and rapidly growing department, we are actively looking to elevate our overall branding, social media presence, and visual identity.",
+                    "Our squad serves as the creative engine for the entire organization—promoting everything from socials and halaqas to community events and Islamic classes, while also capturing and highlighting the energy of our past events."
+                ],
+                bullets: [
+                    "<strong>Event Promotion & Recaps:</strong> Market upcoming socials, halaqas, classes, and community gatherings, and highlight past events through engaging photos and reels.",
+                    "<strong>Content Creation & Editing:</strong> Capture photo and video coverage at events, edit promotional flyers, and produce short-form video reels.",
+                    "<strong>Creative Strategy & Branding:</strong> Brainstorm fresh campaign ideas, help refine Ihya's visual branding, and contribute to the growth of a brand-new department."
                 ]
             },
             {
-                badge: "Events & Community",
-                isOpenPitch: false,
-                title: "Community Experience & Events Coordinator",
-                commitment: "5–10 hours/week (Hybrid — Remote planning + In-person NYC events)",
-                compensation: "Unpaid Volunteer Leadership Role",
-                about: "IHYA NYC thrives on bringing young professionals together in real life—from rock climbing and sports nights to career panels and networking mixers. We’re looking for an organized, people-first builder to plan, coordinate, and run our monthly socials and flagship gatherings from concept to wrap-up.",
-                sections: [
-                    {
-                        heading: "What You’ll Do",
-                        items: [
-                            "<strong>End-to-End Event Execution:</strong> Own event logistics including venue scouting, vendor outreach, ticketing/RSVP tracking, and day-of run-of-show.",
-                            "<strong>Curate Engaging Experiences:</strong> Pitch and design fresh social, wellness, and professional development formats tailored to NYC young adults.",
-                            "<strong>Manage Community Flow:</strong> Welcome attendees, foster introductions, and ensure every event feels warm, structured, and seamless.",
-                            "<strong>Coordinate with Marketing:</strong> Share event details, timelines, and visual needs early so promotions run smoothly."
-                        ]
-                    },
-                    {
-                        heading: "Who You Are",
-                        items: [
-                            "Based in or easily commuting to NYC, with availability to attend the events you help organize.",
-                            "Detail-oriented problem solver who stays calm on event day and enjoys hosting people.",
-                            "Comfortable managing spreadsheets, timelines, and vendor communications for 5–10 hours/week."
-                        ]
-                    },
-                    {
-                        heading: "Why Join IHYA NYC",
-                        items: [
-                            "Hands-on leadership experience producing live events in New York City.",
-                            "Expand your personal and professional network across healthcare, tech, finance, and entrepreneurship.",
-                            "Shape the culture and community experience of a registered NYC nonprofit."
-                        ]
-                    }
+                id: "community-events",
+                shortLabel: "Community Events",
+                squadBadge: "Community Events Squad",
+                isSplitSquad: false,
+                title: "Community Events Team Member",
+                primaryFocus: "Design and execute impactful speaker programs and workshops that foster spiritual growth.",
+                about: [
+                    "You will join a dedicated Community Events Squad within Ihya's core team. Our squad brings the community together by designing and executing meaningful educational and spiritual gatherings that foster connection, learning, and growth.",
+                    "From hosting dynamic visiting speakers to organizing in-depth workshop sessions, you will help shape impactful programs tailored for young professionals."
+                ],
+                bullets: [
+                    "<strong>Speakers & Programming:</strong> Brainstorm relevant event topics, invite dynamic speakers from across the country, organize longer workshop sessions, and curate tailored programming for both men and women.",
+                    "<strong>Logistics & Event Operations:</strong> Coordinate venue bookings, organize catering, and assist with on-site event setup and execution to ensure seamless gatherings.",
+                    "<strong>Cross-Department Collaboration:</strong> Work closely with other Ihya departments—especially the Marketing Squad—to align on timelines, event details, and promotional needs."
                 ]
             },
             {
-                badge: "Open Role",
-                isOpenPitch: true,
-                title: "Open Role: Tell Us What You Can Do",
-                commitment: "Flexible (Project-based or 5–10 hours/week)",
-                compensation: "Unpaid Volunteer Role",
-                about: "Don’t see a specific seat that matches your background, but want to build with IHYA NYC? We’re always looking for proactive people with skills we haven’t even listed yet. Whether your strength is partnerships, fundraising/grants, photography, web development, operations, or community outreach—pitch us how you want to contribute.",
-                sections: [
-                    {
-                        heading: "How It Works",
-                        items: [
-                            "Submit your resume or portfolio along with a short pitch on the specific skill set or project you’d like to own.",
-                            "If there’s a strong alignment with our upcoming initiatives, we’ll pair you with a board lead to scope a defined role or project around your strengths.",
-                            "Even if timing isn’t immediate, you’ll be first on our radar as new initiatives launch."
-                        ]
-                    },
-                    {
-                        heading: "Ideas We Love Hearing About",
-                        items: [
-                            "Event photography & videography",
-                            "Corporate sponsorships, partnerships & grant research",
-                            "Web design, frontend development & analytics",
-                            "Community partnerships & campus/young-professional outreach",
-                            "Operations, finance & nonprofit administration"
-                        ]
-                    },
-                    {
-                        heading: "Why Join IHYA NYC",
-                        items: [
-                            "Carve out a role tailored to your exact strengths and career goals.",
-                            "Gain real startup-style nonprofit execution experience without red tape.",
-                            "Join a tight-knit team building meaningful spaces for young professionals in NYC."
-                        ]
-                    }
+                id: "community-socials",
+                shortLabel: "Socials",
+                squadBadge: "Brothers' & Sisters' Squads",
+                isSplitSquad: true,
+                title: "Community Socials Team Member",
+                primaryFocus: "Build authentic brotherhood and sisterhood through engaging social and athletic gatherings.",
+                about: [
+                    "Community Socials operates as two separate squads—one dedicated to Brothers and one dedicated to Sisters. You will join your respective squad within Ihya's core team to create welcoming, engaging events that generate community interest and foster genuine brotherhood or sisterhood.",
+                    "Social gatherings typically take place once a month (with potential to increase as the community grows), alongside recurring sports meetups for the Brothers' Squad."
+                ],
+                bullets: [
+                    "<strong>Creative Event Planning:</strong> Brainstorm and organize fun, memorable socials that bring people together. Past events have included hiking, arts and crafts, picnics, potlucks, rock climbing, white water rafting, game nights, and watch parties.",
+                    "<strong>Recurring Athletics (Brothers' Squad):</strong> Coordinate regular biweekly sports sessions such as basketball or soccer to keep brothers consistently connected.",
+                    "<strong>Logistics & Cross-Team Coordination:</strong> Handle outing details, reservations, and host duties while collaborating with other departments—especially Marketing—to promote upcoming socials."
+                ]
+            },
+            {
+                id: "halaqas",
+                shortLabel: "Halaqas",
+                squadBadge: "Brothers' & Sisters' Squads",
+                isSplitSquad: true,
+                title: "Halaqas Team Member",
+                primaryFocus: "Cultivate consistent, spiritually uplifting learning circles that nourish faith and connection.",
+                about: [
+                    "Halaqas operate through two separate squads within Ihya's core team—one dedicated to Brothers (meeting weekly) and one dedicated to Sisters (meeting biweekly). You will join your respective squad to cultivate consistent, spiritually uplifting learning circles for our community.",
+                    "Together with your squad, you will help shape engaging discussions and multi-part series that nourish faith and connect young professionals through Islamic knowledge."
+                ],
+                bullets: [
+                    "<strong>Topic & Series Brainstorming:</strong> Collaborate with speakers to brainstorm standalone sessions as well as multi-week series. Past halaqa series have included The 4 Rightly Guided Caliphs, Surah Al Kahf, Life After Death, Preparing for Ramadan, Surah Al-Anbiya, and Women of Jannah.",
+                    "<strong>Organizing Halaqas:</strong> Coordinate session schedules, speaker communication, space setup, and hospitality so weekly Brothers' and biweekly Sisters' halaqas run smoothly.",
+                    "<strong>Cross-Department Collaboration:</strong> Partner with other Ihya squads—especially Marketing—to share series outlines and session details well ahead of promotional deadlines."
+                ]
+            },
+            {
+                id: "fundraising",
+                shortLabel: "Fundraising",
+                squadBadge: "Fundraising Squad",
+                isSplitSquad: false,
+                title: "Fundraising Team Member",
+                primaryFocus: "Sustain and expand Ihya's programming through creative fundraising and strong donor relations.",
+                about: [
+                    "You will join a dedicated Fundraising Squad within Ihya's core team. Our squad plays a vital role in sustaining and expanding Ihya's programming by building genuine relationships with supporters and developing creative, impactful ways to fund community initiatives.",
+                    "Together, we ensure Ihya has the resources needed to host halaqas, community events, classes, and socials throughout the year."
+                ],
+                bullets: [
+                    "<strong>Fundraising Strategy & Ideation:</strong> Come up with creative, effective fundraising ideas and campaigns—from recurring giving drives to event-based appeals—that inspire community generosity.",
+                    "<strong>Direct Outreach & Donor Relations:</strong> Reach out directly to community members and prospective donors, maintain strong ongoing relationships with supporters, share regular updates on Ihya's impact, and collect donor feedback to strengthen engagement.",
+                    "<strong>Finance & Cross-Team Alignment:</strong> Work closely with the Finance team to track progress and ensure target fundraising goals are met, while partnering with Marketing to communicate campaign impact clearly."
+                ]
+            },
+            {
+                id: "islamic-sciences",
+                shortLabel: "Islamic Sciences",
+                squadBadge: "Islamic Sciences Squad",
+                isSplitSquad: false,
+                title: "Islamic Sciences Team Member",
+                primaryFocus: "Deliver structured Islamic education that builds strong foundations in sacred knowledge.",
+                about: [
+                    "You will join a dedicated Islamic Sciences Squad within Ihya's core team. Our department oversees structured Islamic education through two core courses—Quranic Arabic and Islamic Essentials—offered in separate sections for Brothers and Sisters.",
+                    "Together, we support instructors and students to deliver an organized, enriching learning experience that helps young professionals build strong foundations in sacred knowledge."
+                ],
+                bullets: [
+                    "<strong>Assessments & Coursework:</strong> Help create exams, quizzes, and assignments that reinforce student comprehension across Quranic Arabic and Islamic Essentials.",
+                    "<strong>Curriculum Pacing & Progress Monitoring:</strong> Monitor overall class progress, track student engagement, and work alongside instructors to ensure the curriculum stays on track throughout the term.",
+                    "<strong>Fostering Classroom Community:</strong> Cultivate a welcoming, supportive cohort atmosphere within both the Brothers' and Sisters' classes so students stay connected and encouraged in their studies."
                 ]
             }
         ];
 
-        // Render Role Cards
-        function renderRoles() {
-            const grid = document.getElementById("rolesGrid");
-            grid.innerHTML = ROLES.map((role, index) => {
-                const sectionsHtml = (role.sections || []).map(sec => `
-                    <div class="role-section-block">
-                        <div class="role-section-title">${sec.heading}</div>
-                        <ul class="role-bullets">
-                            ${sec.items.map(item => `<li>${item}</li>`).join("")}
-                        </ul>
-                    </div>
-                `).join("");
+        const isMobileViewport = () => window.innerWidth <= 768;
+
+        function renderDirectoryAndRoles() {
+            const jumpBarInner = document.getElementById("jumpBarInner");
+            const rolesList = document.getElementById("rolesList");
+
+            // Render Jump Pills
+            ROLES.forEach((role, index) => {
+                const pill = document.createElement("button");
+                pill.type = "button";
+                pill.className = "jump-pill" + (index === 0 ? " active" : "");
+                pill.dataset.targetId = role.id;
+                pill.textContent = role.shortLabel;
+                pill.addEventListener("click", () => jumpToRole(role.id));
+                jumpBarInner.appendChild(pill);
+            });
+
+            // Render Role Cards (Expanded by default on desktop; collapsed on mobile for quick scanning)
+            const openByDefault = !isMobileViewport();
+
+            rolesList.innerHTML = ROLES.map((role, index) => {
+                const aboutHtml = role.about.map(p => `<p class="role-summary">${p}</p>`).join("");
+                const bulletsHtml = role.bullets.map(item => `<li>${item}</li>`).join("");
 
                 return `
-                    <article class="role-card ${role.isOpenPitch ? "open-pitch" : ""}">
-                        <div>
-                            <div class="role-badges">
-                                <span class="role-badge ${role.isOpenPitch ? "gold" : ""}">${role.badge}</span>
+                    <article class="role-card ${openByDefault ? "is-open" : ""}" id="${role.id}">
+                        <button type="button" class="role-header" aria-expanded="${openByDefault}" onclick="toggleRoleCard('${role.id}')">
+                            <div class="role-header-main">
+                                <div class="role-badges">
+                                    <span class="role-badge ${role.isSplitSquad ? "gold" : ""}">${role.squadBadge}</span>
+                                </div>
+                                <h3>${role.title}</h3>
+                                <p class="role-hook">${role.primaryFocus}</p>
                             </div>
-                            <h3>${role.title}</h3>
-                            <div class="role-meta">
-                                <div><strong>Commitment:</strong> ${role.commitment}</div>
-                                <div><strong>Compensation:</strong> ${role.compensation}</div>
+                            <span class="role-toggle-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="role-body">
+                            <div class="role-section-block">
+                                <div class="role-section-title">About the Role &amp; Department</div>
+                                ${aboutHtml}
                             </div>
                             <div class="role-section-block">
-                                <div class="role-section-title">About the Role</div>
-                                <p class="role-summary">${role.about}</p>
+                                <div class="role-section-title">What You'll Do</div>
+                                <ul class="role-bullets">
+                                    ${bulletsHtml}
+                                </ul>
                             </div>
-                            ${sectionsHtml}
-                        </div>
-                        <div class="role-card-footer">
-                            <button type="button" class="apply-role-btn" onclick="selectRoleAndScroll(${index})">
-                                Apply for This Role
-                            </button>
+                            <div class="role-card-footer">
+                                <a href="#top" class="back-top-link">&uarr; Back to Directory</a>
+                                <button type="button" class="apply-role-btn" onclick="selectRoleAndScroll(${index})">
+                                    Apply for ${role.title} &rarr;
+                                </button>
+                            </div>
                         </div>
                     </article>
                 `;
             }).join("");
+        }
+
+        function toggleRoleCard(roleId, forceOpen = null) {
+            const card = document.getElementById(roleId);
+            if (!card) return;
+            const headerBtn = card.querySelector(".role-header");
+            const shouldOpen = forceOpen !== null ? forceOpen : !card.classList.contains("is-open");
+
+            card.classList.toggle("is-open", shouldOpen);
+            if (headerBtn) headerBtn.setAttribute("aria-expanded", String(shouldOpen));
+        }
+
+        function jumpToRole(roleId) {
+            toggleRoleCard(roleId, true);
+            setActivePill(roleId);
+            const card = document.getElementById(roleId);
+            if (card) {
+                card.scrollIntoView({ behavior: "smooth", block: "start" });
+            }
+        }
+
+        function setActivePill(roleId) {
+            document.querySelectorAll(".jump-pill").forEach(pill => {
+                const isActive = pill.dataset.targetId === roleId;
+                pill.classList.toggle("active", isActive);
+                if (isActive) {
+                    pill.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" });
+                }
+            });
+        }
+
+        // Highlight active pill while scrolling through roles
+        function setupScrollSpy() {
+            const cards = document.querySelectorAll(".role-card");
+            if (!("IntersectionObserver" in window)) return;
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        setActivePill(entry.target.id);
+                    }
+                });
+            }, {
+                rootMargin: "-140px 0px -60% 0px",
+                threshold: 0
+            });
+
+            cards.forEach(card => observer.observe(card));
         }
 
         // Pre-fill Tally form with selected role & scroll down
@@ -432,10 +596,25 @@
             document.getElementById("directFormLink").href = `https://tally.so/r/${TALLY_FORM_ID}`;
         }
 
-        // Initialize roles and Tally embed
-        renderRoles();
+        // Initialize roles, scroll spy, and Tally embed
+        renderDirectoryAndRoles();
+        setupScrollSpy();
         if (typeof Tally !== "undefined") {
             Tally.loadEmbeds();
+        }
+
+        // Hide mobile sticky bottom CTA once user reaches the #apply section
+        const applySection = document.getElementById("apply");
+        const mobileStickyCta = document.getElementById("mobileStickyCta");
+        if ("IntersectionObserver" in window && applySection && mobileStickyCta) {
+            const ctaObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (isMobileViewport()) {
+                        mobileStickyCta.style.display = entry.isIntersecting ? "none" : "flex";
+                    }
+                });
+            }, { threshold: 0.1 });
+            ctaObserver.observe(applySection);
         }
 
         // Donation Modal
