@@ -44,6 +44,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 
     <script async src="https://tally.so/widgets/embed.js"></script>
+    <script src="https://donorbox.org/widget.js" paypalExpress="true"></script>
     
     <script type="application/ld+json">
     {
@@ -96,7 +97,7 @@
         /* Donation Modal */
         .donation-modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); z-index: 2000; align-items: center; justify-content: center; }
         .donation-modal.active { display: flex; }
-        .donation-modal-content { position: relative; width: 90%; max-width: 1000px; height: 85vh; background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,0.3); display: flex; flex-direction: column; }
+        .donation-modal-content { position: relative; width: 90%; max-width: 620px; height: 88vh; background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,0.3); display: flex; flex-direction: column; }
         .donation-modal-header { background: var(--ihya-green); color: white; padding: 1rem 1.5rem; display: flex; justify-content: space-between; align-items: center; flex-shrink: 0; }
         .donation-modal-header h3 { font-size: 1.2rem; }
         .modal-close { background: none; border: none; color: white; font-size: 2rem; cursor: pointer; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 50%; transition: background 0.3s; }
@@ -106,7 +107,8 @@
         .zelle-banner-text strong { color: var(--ihya-green-dark); }
         .zelle-copy-btn { background: var(--ihya-green); color: var(--ihya-white); border: none; padding: 0.45rem 1rem; border-radius: 50px; font-family: inherit; font-size: 0.85rem; font-weight: 500; cursor: pointer; transition: background 0.2s ease; white-space: nowrap; }
         .zelle-copy-btn:hover { background: var(--ihya-green-dark); }
-        .donation-modal iframe { width: 100%; flex: 1; border: none; }
+        .donation-modal-body { flex: 1; overflow-y: auto; padding: 1.25rem; display: flex; justify-content: center; background: var(--ihya-white); }
+        .donation-modal-body iframe { width: 100%; max-width: 500px; min-width: 250px; height: 900px; border: none; flex-shrink: 0; }
 
         /* Hero */
         .hero { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 8rem 4% 4rem; background: linear-gradient(rgba(19,67,50,0.8), rgba(19,67,50,0.6)), url('WhatsApp Image 2025-12-24 at 17.18.10.jpeg'); background-size: cover; background-position: center; background-attachment: fixed; position: relative; }
@@ -230,7 +232,21 @@
                 </div>
                 <button type="button" class="zelle-copy-btn" id="copyZelleBtn" onclick="copyZelleEmail()">Copy Zelle Email</button>
             </div>
-            <iframe src="https://www.launchgood.com/v4/campaign/ihya_nyc?src=6532011" title="LaunchGood Donation" id="donationFrame"></iframe>
+            <div class="donation-modal-body">
+                <iframe
+                    src="https://donorbox.org/embed/support-ihya-nyc?"
+                    name="donorbox"
+                    allowpaymentrequest="allowpaymentrequest"
+                    seamless="seamless"
+                    frameborder="0"
+                    scrolling="no"
+                    height="900px"
+                    width="100%"
+                    style="max-width: 500px; min-width: 250px; max-height:none!important"
+                    allow="payment"
+                    title="Donorbox Donation"
+                    id="donationFrame"></iframe>
+            </div>
         </div>
     </div>
 
