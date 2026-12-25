@@ -44,7 +44,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 
     <script async src="https://tally.so/widgets/embed.js"></script>
-    <script src="https://donorbox.org/widget.js" paypalExpress="true"></script>
     
     <script type="application/ld+json">
     {
@@ -84,7 +83,7 @@
         .nav-links a:hover { color: var(--ihya-green); }
         .nav-volunteer-btn { padding: 0.5rem 1.15rem; border-radius: 50px; border: 1.5px solid var(--ihya-green); color: var(--ihya-green) !important; background: rgba(27, 94, 65, 0.06); font-weight: 600 !important; transition: all 0.25s ease; }
         .nav-volunteer-btn:hover { background: var(--ihya-green); color: var(--ihya-white) !important; transform: translateY(-1px); }
-        .sustain-btn { background: var(--ihya-green) !important; color: var(--ihya-white) !important; padding: 0.75rem 1.75rem; border-radius: 50px; box-shadow: 0 4px 15px rgba(27, 94, 65, 0.3); border: none; cursor: pointer; font-family: inherit; font-size: 0.9rem; font-weight: 500; transition: all 0.3s ease; }
+        .sustain-btn { background: var(--ihya-green) !important; color: var(--ihya-white) !important; padding: 0.75rem 1.75rem; border-radius: 50px; box-shadow: 0 4px 15px rgba(27, 94, 65, 0.3); border: none; cursor: pointer; font-family: inherit; font-size: 0.9rem; font-weight: 500; transition: all 0.3s ease; text-decoration: none; display: inline-block; }
         .sustain-btn:hover { background: var(--ihya-green-dark) !important; transform: translateY(-2px); }
         .mobile-menu-btn { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; z-index: 1001; }
         .mobile-menu-btn span { width: 25px; height: 2px; background: var(--ihya-text); transition: all 0.3s ease; }
@@ -94,29 +93,13 @@
         .mobile-overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.5); z-index: 999; }
         .mobile-overlay.active { display: block; }
 
-        /* Donation Modal */
-        .donation-modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); z-index: 2000; align-items: center; justify-content: center; }
-        .donation-modal.active { display: flex; }
-        .donation-modal-content { position: relative; width: 90%; max-width: 620px; height: 88vh; background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,0.3); display: flex; flex-direction: column; }
-        .donation-modal-header { background: var(--ihya-green); color: white; padding: 1rem 1.5rem; display: flex; justify-content: space-between; align-items: center; flex-shrink: 0; }
-        .donation-modal-header h3 { font-size: 1.2rem; }
-        .modal-close { background: none; border: none; color: white; font-size: 2rem; cursor: pointer; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 50%; transition: background 0.3s; }
-        .modal-close:hover { background: rgba(255,255,255,0.2); }
-        .zelle-banner { background: var(--ihya-cream); border-bottom: 1px solid var(--ihya-sand); padding: 0.85rem 1.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; flex-shrink: 0; }
-        .zelle-banner-text { font-size: 0.95rem; color: var(--ihya-text); }
-        .zelle-banner-text strong { color: var(--ihya-green-dark); }
-        .zelle-copy-btn { background: var(--ihya-green); color: var(--ihya-white); border: none; padding: 0.45rem 1rem; border-radius: 50px; font-family: inherit; font-size: 0.85rem; font-weight: 500; cursor: pointer; transition: background 0.2s ease; white-space: nowrap; }
-        .zelle-copy-btn:hover { background: var(--ihya-green-dark); }
-        .donation-modal-body { flex: 1; overflow-y: auto; padding: 1.25rem; display: flex; justify-content: center; background: var(--ihya-white); }
-        .donation-modal-body iframe { width: 100%; max-width: 500px; min-width: 250px; height: 900px; border: none; flex-shrink: 0; }
-
         /* Hero */
         .hero { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 8rem 4% 4rem; background: linear-gradient(rgba(19,67,50,0.8), rgba(19,67,50,0.6)), url('WhatsApp Image 2025-12-24 at 17.18.10.jpeg'); background-size: cover; background-position: center; background-attachment: fixed; position: relative; }
         .hero-logo { width: 200px; margin-bottom: 2rem; animation: fadeInUp 0.8s ease forwards; filter: brightness(0) invert(1); }
         .hero h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); color: var(--ihya-white); margin-bottom: 1.5rem; animation: fadeInUp 0.8s ease 0.2s forwards; opacity: 0; text-shadow: 0 2px 10px rgba(0,0,0,0.3); }
         .hero p { font-size: 1.2rem; color: var(--ihya-cream); max-width: 600px; margin: 0 auto 2.5rem; animation: fadeInUp 0.8s ease 0.4s forwards; opacity: 0; }
         .hero-cta { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; animation: fadeInUp 0.8s ease 0.6s forwards; opacity: 0; }
-        .btn-primary { background: var(--ihya-green); color: var(--ihya-white); padding: 1rem 2.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; transition: all 0.3s ease; box-shadow: 0 4px 20px rgba(27,94,65,0.35); border: none; cursor: pointer; font-family: inherit; font-size: 1rem; }
+        .btn-primary { background: var(--ihya-green); color: var(--ihya-white); padding: 1rem 2.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; transition: all 0.3s ease; box-shadow: 0 4px 20px rgba(27,94,65,0.35); border: none; cursor: pointer; font-family: inherit; font-size: 1rem; display: inline-block; }
         .btn-primary:hover { background: var(--ihya-white); color: var(--ihya-green-dark); transform: translateY(-2px); }
         .btn-secondary { background: transparent; color: var(--ihya-white); padding: 1rem 2.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; border: 2px solid var(--ihya-white); transition: all 0.3s ease; }
         .btn-secondary:hover { background: var(--ihya-white); color: var(--ihya-green-dark); }
@@ -167,7 +150,7 @@
         .sustain-content h2 { color: var(--ihya-white); font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 1.5rem; }
         .sustain-content > p { font-size: 1.2rem; opacity: 0.9; margin-bottom: 2.5rem; }
         .donation-tiers { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 2rem; }
-        .tier-btn { padding: 0.875rem 2rem; background: rgba(255,255,255,0.15); border: 2px solid rgba(255,255,255,0.3); border-radius: 50px; color: var(--ihya-white); font-size: 1rem; font-weight: 500; cursor: pointer; transition: all 0.3s ease; font-family: inherit; }
+        .tier-btn { padding: 0.875rem 2rem; background: rgba(255,255,255,0.15); border: 2px solid rgba(255,255,255,0.3); border-radius: 50px; color: var(--ihya-white); font-size: 1rem; font-weight: 500; cursor: pointer; transition: all 0.3s ease; font-family: inherit; text-decoration: none; display: inline-block; }
         .tier-btn:hover, .tier-btn.active { background: var(--ihya-white); color: var(--ihya-green); border-color: var(--ihya-white); }
         .donate-btn { background: var(--ihya-white); color: var(--ihya-green); padding: 1.25rem 3rem; border-radius: 50px; text-decoration: none; font-weight: 600; font-size: 1.1rem; display: inline-block; transition: all 0.3s ease; border: none; cursor: pointer; font-family: inherit; }
         .donate-btn:hover { transform: translateY(-3px); box-shadow: 0 8px 25px rgba(0,0,0,0.2); }
@@ -215,50 +198,20 @@
             .carousel-dot.active { background: var(--ihya-green); width: 24px; border-radius: 4px; }
             .tally-card { padding: 1rem; }
             .social-link { width: 55px; height: 55px; }
-            .donation-modal-content { width: 95%; height: 90vh; }
         }
     </style>
 </head>
 <body>
-    <div class="donation-modal" id="donationModal">
-        <div class="donation-modal-content">
-            <div class="donation-modal-header">
-                <h3>Support IHYA NYC</h3>
-                <button class="modal-close" id="closeModal" aria-label="Close">&times;</button>
-            </div>
-            <div class="zelle-banner">
-                <div class="zelle-banner-text">
-                    We also accept direct zero-fee donations via <strong>Zelle</strong> to <strong>ihyanyc@gmail.com</strong> (include your email in the memo for a tax receipt).
-                </div>
-                <button type="button" class="zelle-copy-btn" id="copyZelleBtn" onclick="copyZelleEmail()">Copy Zelle Email</button>
-            </div>
-            <div class="donation-modal-body">
-                <iframe
-                    src="https://donorbox.org/embed/support-ihya-nyc?"
-                    name="donorbox"
-                    allowpaymentrequest="allowpaymentrequest"
-                    seamless="seamless"
-                    frameborder="0"
-                    scrolling="no"
-                    height="900px"
-                    width="100%"
-                    style="max-width: 500px; min-width: 250px; max-height:none!important"
-                    allow="payment"
-                    title="Donorbox Donation"
-                    id="donationFrame"></iframe>
-            </div>
-        </div>
-    </div>
-
     <nav id="navbar">
         <a href="#" class="logo"><img src="ihya-logo.png" alt="IHYA NYC Logo"></a>
         <div class="nav-links" id="navLinks">
             <a href="about.html">About</a>
             <a href="volunteer.html" class="nav-volunteer-btn">Volunteer</a>
             <a href="#events">Events</a>
+            <a href="courses.html">Courses</a>
             <a href="/links">Links</a>
             <a href="#subscribe">Stay Connected</a>
-            <button class="sustain-btn" onclick="openDonationModal()">Sustain</button>
+            <a href="sustain.html" class="sustain-btn">Sustain</a>
         </div>
         <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
             <span></span><span></span><span></span>
@@ -273,7 +226,7 @@
             <h1>A Space for Reconnection</h1>
             <p>IHYA is a collective for young professionals to reconnect — with their faith, purpose, and each other. Growing together through spiritual reflection, meaningful bonds, and shared growth.</p>
             <div class="hero-cta">
-                <button class="btn-primary" onclick="openDonationModal()">Sustain Our Mission</button>
+                <a href="sustain.html" class="btn-primary">Sustain Our Mission</a>
                 <a href="#events" class="btn-secondary">View Events</a>
             </div>
         </div>
@@ -308,12 +261,12 @@
             <h2>Sustain Our Mission</h2>
             <p>Your support keeps IHYA running — funding our events, spaces, and programs that help brothers reconnect with faith and community.</p>
             <div class="donation-tiers">
-                <button class="tier-btn" onclick="openDonationModal()">$25</button>
-                <button class="tier-btn" onclick="openDonationModal()">$50</button>
-                <button class="tier-btn active" onclick="openDonationModal()">$100</button>
-                <button class="tier-btn" onclick="openDonationModal()">$250</button>
+                <a href="sustain.html#give" class="tier-btn">$25</a>
+                <a href="sustain.html#give" class="tier-btn">$50</a>
+                <a href="sustain.html#give" class="tier-btn active">$100</a>
+                <a href="sustain.html#give" class="tier-btn">$250</a>
             </div>
-            <button class="donate-btn" onclick="openDonationModal()">Donate Now</button>
+            <a href="sustain.html" class="donate-btn">Donate Now</a>
             <p style="margin-top:1.5rem;font-size:0.9rem;opacity:0.8;">Monthly sustainers help us plan ahead and grow our impact</p>
         </div>
     </section>
@@ -369,31 +322,6 @@
         if (typeof Tally !== "undefined") {
             Tally.loadEmbeds();
         }
-
-        function openDonationModal() {
-            document.getElementById('donationModal').classList.add('active');
-            document.body.style.overflow = 'hidden';
-        }
-        function closeDonationModal() {
-            document.getElementById('donationModal').classList.remove('active');
-            document.body.style.overflow = '';
-        }
-        function copyZelleEmail() {
-            navigator.clipboard.writeText('ihyanyc@gmail.com').then(function() {
-                const btn = document.getElementById('copyZelleBtn');
-                btn.textContent = 'Copied!';
-                setTimeout(function() {
-                    btn.textContent = 'Copy Zelle Email';
-                }, 2000);
-            });
-        }
-        document.getElementById('closeModal').addEventListener('click', closeDonationModal);
-        document.getElementById('donationModal').addEventListener('click', function(e) {
-            if (e.target === this) closeDonationModal();
-        });
-        document.addEventListener('keydown', function(e) {
-            if (e.key === 'Escape') closeDonationModal();
-        });
 
         const navbar = document.getElementById('navbar');
         window.addEventListener('scroll', () => {
