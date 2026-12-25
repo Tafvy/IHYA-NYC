@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M5H07X8KP4"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-M5H07X8KP4');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>2027 Islamic Classes & Curriculum — IHYA NYC</title>
+    <meta name="description" content="Explore IHYA NYC's 2027 online Islamic Sciences and Quranic Arabic curriculum for adults ages 22+. 25 sessions (Jan 18 – Jul 26, 2027) with recordings.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ihyanyc.org/classes.html">
+    <meta property="og:title" content="2027 Islamic Classes — IHYA NYC">
+    <meta property="og:description" content="100% online + recordings for adults 22+: Islamic Sciences (Mondays) and Quranic Arabic (Wednesdays).">
+    <meta property="og:image" content="https://ihyanyc.org/og-image.jpg">
+
+    <link rel="canonical" href="https://ihyanyc.org/classes.html">
+    <link rel="icon" type="image/png" href="ihya-logo.png">
+    <link rel="apple-touch-icon" href="ihya-logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --ihya-green: #1B5E41;
+            --ihya-green-light: #2D7A5A;
+            --ihya-green-dark: #134332;
+            --ihya-gold: #B8A04A;
+            --ihya-cream: #F8F5F0;
+            --ihya-sand: #E8E2D9;
+            --ihya-text: #2C2C2C;
+            --ihya-text-light: #5A5A5A;
+            --ihya-white: #FFFFFF;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'DM Sans', sans-serif; color: var(--ihya-text); background: var(--ihya-cream); line-height: 1.65; }
+        h1, h2, h3 { font-family: 'Cormorant Garamond', serif; font-weight: 500; line-height: 1.2; }
+
+        /* Navigation */
+        nav { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; padding: 1rem 4%; display: flex; justify-content: space-between; align-items: center; background: rgba(248, 245, 240, 0.95); backdrop-filter: blur(10px); transition: all 0.3s ease; }
+        nav.scrolled { padding: 0.6rem 4%; box-shadow: 0 2px 20px rgba(0,0,0,0.08); }
+        .logo img { height: 55px; transition: all 0.3s ease; }
+        nav.scrolled .logo img { height: 45px; }
+        .nav-links { display: flex; gap: 2rem; align-items: center; }
+        .nav-links a { text-decoration: none; color: var(--ihya-text); font-size: 0.9rem; font-weight: 500; transition: color 0.3s ease; }
+        .nav-links a:hover { color: var(--ihya-green); }
+        .nav-links a.active-link { color: var(--ihya-green-dark); font-weight: 600; text-decoration: underline; text-underline-offset: 6px; }
+        .nav-volunteer-btn { padding: 0.5rem 1.15rem; border-radius: 50px; border: 1.5px solid var(--ihya-green); color: var(--ihya-green) !important; background: rgba(27, 94, 65, 0.06); font-weight: 600 !important; transition: all 0.25s ease; }
+        .nav-volunteer-btn:hover { background: var(--ihya-green); color: var(--ihya-white) !important; transform: translateY(-1px); }
+        .sustain-btn { background: var(--ihya-green) !important; color: var(--ihya-white) !important; padding: 0.75rem 1.75rem; border-radius: 50px; box-shadow: 0 4px 15px rgba(27, 94, 65, 0.3); font-size: 0.9rem; font-weight: 500; transition: all 0.3s ease; }
+        .sustain-btn:hover { background: var(--ihya-green-dark) !important; transform: translateY(-2px); }
+
+        .mobile-menu-btn { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; z-index: 1001; }
+        .mobile-menu-btn span { width: 25px; height: 2px; background: var(--ihya-text); transition: all 0.3s ease; }
+        .mobile-menu-btn.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+        .mobile-menu-btn.active span:nth-child(2) { opacity: 0; }
+        .mobile-menu-btn.active span:nth-child(3) { transform: rotate(-45deg) translate(7px, -6px); }
+        .mobile-overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 999; }
+        .mobile-overlay.active { display: block; }
+
+        /* Hero */
+        .hero { padding: 9.5rem 4% 4.75rem; background: linear-gradient(135deg, rgba(19,67,50,0.94), rgba(27,94,65,0.89)), url('WhatsApp Image 2025-12-24 at 17.18.10.jpeg'); background-size: cover; background-position: center; color: var(--ihya-white); text-align: center; }
+        .hero-inner { max-width: 820px; margin: 0 auto; }
+        .hero-badge { display: inline-block; padding: 0.35rem 1rem; border-radius: 50px; background: rgba(184,160,74,0.22); border: 1px solid rgba(184,160,74,0.55); color: #F5E8B8; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 1.25rem; }
+        .hero h1 { font-size: clamp(2.4rem, 5.5vw, 4rem); color: var(--ihya-white); margin-bottom: 1.15rem; }
+        .hero p { font-size: 1.12rem; color: var(--ihya-cream); max-width: 660px; margin: 0 auto 2.2rem; opacity: 0.95; }
+        .hero-cta { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+        .btn-light { background: var(--ihya-white); color: var(--ihya-green-dark); padding: 0.98rem 2.2rem; border-radius: 50px; text-decoration: none; font-weight: 600; font-size: 1rem; transition: all 0.25s ease; box-shadow: 0 6px 24px rgba(0,0,0,0.2); }
+        .btn-light:hover { transform: translateY(-2px); background: var(--ihya-cream); }
+        .btn-outline-light { background: transparent; color: var(--ihya-white); padding: 0.98rem 2.2rem; border-radius: 50px; text-decoration: none; font-weight: 500; font-size: 1rem; border: 2px solid rgba(255,255,255,0.85); transition: all 0.25s ease; }
+        .btn-outline-light:hover { background: var(--ihya-white); color: var(--ihya-green-dark); }
+
+        /* Snapshot Strip */
+        .snapshot { background: var(--ihya-white); border-bottom: 1px solid var(--ihya-sand); padding: 2rem 4%; }
+        .snapshot-grid { max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; }
+        .snapshot-item { padding: 0.5rem 0; }
+        .snapshot-label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ihya-gold); font-weight: 700; margin-bottom: 0.25rem; }
+        .snapshot-value { font-size: 1.05rem; font-weight: 600; color: var(--ihya-green-dark); }
+        .snapshot-sub { font-size: 0.88rem; color: var(--ihya-text-light); }
+
+        /* Sections */
+        section { padding: 5rem 4%; }
+        .section-inner { max-width: 1120px; margin: 0 auto; }
+        .section-header { text-align: center; max-width: 720px; margin: 0 auto 3rem; }
+        .section-header h2 { font-size: clamp(2rem, 4vw, 2.9rem); color: var(--ihya-green-dark); margin-bottom: 0.75rem; }
+        .section-header p { color: var(--ihya-text-light); font-size: 1.04rem; }
+
+        /* Course Tracks */
+        #curriculum { background: var(--ihya-cream); }
+        .track-block { background: var(--ihya-white); border: 1px solid var(--ihya-sand); border-radius: 22px; padding: 2.25rem; margin-bottom: 2.5rem; box-shadow: 0 8px 28px rgba(0,0,0,0.04); }
+        .track-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; flex-wrap: wrap; padding-bottom: 1.5rem; margin-bottom: 1.75rem; border-bottom: 1px solid var(--ihya-sand); }
+        .track-kicker { display: inline-block; padding: 0.25rem 0.8rem; border-radius: 50px; background: rgba(27,94,65,0.1); color: var(--ihya-green); font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem; }
+        .track-header h3 { font-size: clamp(1.75rem, 3vw, 2.25rem); color: var(--ihya-green-dark); }
+        .track-schedule { font-size: 0.95rem; font-weight: 600; color: var(--ihya-green-dark); background: var(--ihya-cream); border: 1px solid var(--ihya-sand); padding: 0.55rem 1rem; border-radius: 12px; }
+
+        .track-layout { display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 2rem; align-items: start; }
+        .subjects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; }
+        .subject-card { background: var(--ihya-cream); border: 1px solid var(--ihya-sand); border-radius: 16px; padding: 1.4rem; }
+        .subject-num { font-size: 0.76rem; font-weight: 700; color: var(--ihya-gold); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.25rem; }
+        .subject-card h4 { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; color: var(--ihya-green-dark); margin-bottom: 0.35rem; }
+        .subject-text { font-size: 0.9rem; font-weight: 600; color: var(--ihya-green); margin-bottom: 0.6rem; }
+        .subject-card p { font-size: 0.93rem; color: var(--ihya-text-light); }
+
+        .flyer-panel { background: var(--ihya-cream); border: 1px solid var(--ihya-sand); border-radius: 18px; padding: 1.2rem; text-align: center; }
+        .flyer-thumb-btn { display: block; width: 100%; border: none; background: none; padding: 0; cursor: zoom-in; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 22px rgba(0,0,0,0.08); }
+        .flyer-thumb-btn img { width: 100%; aspect-ratio: 4/5; object-fit: cover; display: block; }
+        .flyer-caption { font-size: 0.85rem; color: var(--ihya-text-light); margin-top: 0.75rem; }
+        .flyer-placeholder { width: 100%; aspect-ratio: 4/5; border-radius: 12px; background: linear-gradient(155deg, var(--ihya-green-dark) 0%, var(--ihya-green) 100%); color: var(--ihya-white); padding: 1.75rem; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.65rem; }
+        .flyer-placeholder strong { font-family: 'Cormorant Garamond', serif; font-size: 1.7rem; font-weight: 500; }
+        .flyer-placeholder span { font-size: 0.88rem; opacity: 0.88; }
+
+        .tuition-note { margin-top: 1.5rem; padding: 1rem 1.35rem; background: var(--ihya-cream); border-left: 4px solid var(--ihya-gold); border-radius: 0 12px 12px 0; font-size: 0.94rem; color: var(--ihya-text); }
+        .tuition-note del { color: var(--ihya-text-light); margin-right: 0.35rem; }
+
+        /* Instructors */
+        #instructors { background: var(--ihya-sand); }
+        .instructors-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.75rem; }
+        .instructor-card { background: var(--ihya-white); border-radius: 18px; padding: 2rem; box-shadow: 0 6px 22px rgba(0,0,0,0.05); }
+        .track-pill { display: inline-block; padding: 0.25rem 0.75rem; border-radius: 50px; background: rgba(184,160,74,0.18); color: #8A7426; font-size: 0.76rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.75rem; }
+        .instructor-card h3 { font-size: 1.7rem; color: var(--ihya-green-dark); margin-bottom: 0.45rem; }
+        .instructor-card p { color: var(--ihya-text-light); font-size: 0.96rem; }
+
+        /* Schedule & Registration */
+        #register { background: var(--ihya-cream); }
+        .register-card { background: var(--ihya-green-dark); color: var(--ihya-white); border-radius: 24px; padding: 3rem 2.25rem; text-align: center; box-shadow: 0 16px 40px rgba(19,67,50,0.22); }
+        .register-card h2 { font-size: clamp(2rem, 4vw, 2.85rem); color: var(--ihya-white); margin-bottom: 0.85rem; }
+        .register-card > p { max-width: 680px; margin: 0 auto 1.75rem; color: var(--ihya-cream); font-size: 1.04rem; }
+        .schedule-summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; max-width: 860px; margin: 0 auto 2.25rem; text-align: left; }
+        .schedule-box { background: rgba(255,255,255,0.09); border: 1px solid rgba(255,255,255,0.18); border-radius: 14px; padding: 1.1rem 1.25rem; }
+        .schedule-box strong { display: block; color: #F5E8B8; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.25rem; }
+        .schedule-box span { font-size: 0.95rem; color: var(--ihya-white); }
+        .register-contact { margin-top: 1.35rem; font-size: 0.94rem; color: var(--ihya-cream); opacity: 0.92; }
+        .register-contact a { color: #F5E8B8; font-weight: 600; }
+
+        /* Lightbox Modal */
+        .lightbox { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.88); z-index: 2500; align-items: center; justify-content: center; padding: 1.5rem; }
+        .lightbox.active { display: flex; }
+        .lightbox-inner { position: relative; max-width: 560px; width: 100%; }
+        .lightbox-inner img { width: 100%; border-radius: 14px; display: block; box-shadow: 0 20px 60px rgba(0,0,0,0.5); }
+        .lightbox-close { position: absolute; top: -46px; right: 0; background: none; border: none; color: var(--ihya-white); font-size: 2.2rem; cursor: pointer; line-height: 1; }
+
+        /* Footer */
+        footer { background: var(--ihya-green-dark); color: var(--ihya-white); padding: 3rem 4%; text-align: center; }
+        .footer-logo-img { height: 60px; margin-bottom: 1rem; filter: brightness(0) invert(1); opacity: 0.9; }
+        footer p { opacity: 0.78; font-size: 0.9rem; }
+
+        @media (max-width: 900px) {
+            .track-layout { grid-template-columns: 1fr; }
+            .flyer-panel { max-width: 420px; margin: 0 auto; width: 100%; }
+        }
+        @media (max-width: 768px) {
+            .mobile-menu-btn { display: flex; }
+            .nav-links { position: fixed; top: 0; right: -100%; width: 80%; max-width: 350px; height: 100vh; background: var(--ihya-cream); flex-direction: column; justify-content: center; gap: 1.75rem; transition: right 0.3s ease; box-shadow: -4px 0 20px rgba(0,0,0,0.1); }
+            .nav-links.active { right: 0; }
+            .track-block { padding: 1.5rem; }
+            .hero { padding-top: 8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav id="navbar">
+        <a href="/" class="logo"><img src="ihya-logo.png" alt="IHYA NYC Logo"></a>
+        <div class="nav-links" id="navLinks">
+            <a href="about.html">About</a>
+            <a href="volunteer.html" class="nav-volunteer-btn">Volunteer</a>
+            <a href="/#events">Events</a>
+            <a href="classes.html" class="active-link">Classes</a>
+            <a href="/links">Links</a>
+            <a href="/#subscribe">Stay Connected</a>
+            <a href="sustain.html" class="sustain-btn">Sustain</a>
+        </div>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+
+    <!-- HERO -->
+    <header class="hero">
+        <div class="hero-inner">
+            <span class="hero-badge">2027 Cohort • Ages 22+ • 100% Online + Recordings</span>
+            <h1>Islamic Sciences &amp; Quranic Arabic</h1>
+            <p>A structured 25-session cohort for Muslim adults ages 22+ to study classical texts, build foundational Quranic Arabic, and grow in character—with live sessions and recordings available.</p>
+            <div class="hero-cta">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSekUbdGUuyfdXxBvf3mL6mAGBRz5ANNrDJWqMGDSMDCTE2ZGg/viewform" target="_blank" rel="noopener" class="btn-light">Register Now →</a>
+                <a href="#curriculum" class="btn-outline-light">Explore Curriculum ↓</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- SNAPSHOT BAR -->
+    <div class="snapshot">
+        <div class="snapshot-grid">
+            <div class="snapshot-item">
+                <div class="snapshot-label">Cohort Dates</div>
+                <div class="snapshot-value">Jan 18 – Jul 26, 2027</div>
+                <div class="snapshot-sub">25 Sessions • Ramadan &amp; Eid Breaks</div>
+            </div>
+            <div class="snapshot-item">
+                <div class="snapshot-label">Format</div>
+                <div class="snapshot-value">100% Online + Recordings</div>
+                <div class="snapshot-sub">Join live or catch up on demand</div>
+            </div>
+            <div class="snapshot-item">
+                <div class="snapshot-label">Audience</div>
+                <div class="snapshot-value">Adults Ages 22+</div>
+                <div class="snapshot-sub">Brothers &amp; Sisters tracks</div>
+            </div>
+            <div class="snapshot-item">
+                <div class="snapshot-label">Islamic Sciences Tuition</div>
+                <div class="snapshot-value">$500 Early Bird</div>
+                <div class="snapshot-sub">$700 standard • Early bird til Jan 8</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CURRICULUM -->
+    <section id="curriculum">
+        <div class="section-inner">
+            <div class="section-header">
+                <h2>2027 Courses, Subjects &amp; Texts</h2>
+                <p>Designed for working adults and young professionals seeking grounded scholarship, practical clarity, and sustained spiritual growth.</p>
+            </div>
+
+            <!-- COURSE 1: ISLAMIC SCIENCES -->
+            <article class="track-block">
+                <div class="track-header">
+                    <div>
+                        <span class="track-kicker">Course 1</span>
+                        <h3>Islamic Sciences</h3>
+                    </div>
+                    <div class="track-schedule">Mondays • 6:30–9:00 PM EST</div>
+                </div>
+
+                <div class="track-layout">
+                    <div class="subjects-grid">
+                        <div class="subject-card">
+                            <div class="subject-num">Subject 01</div>
+                            <h4>Fiqh (Islamic Law)</h4>
+                            <div class="subject-text">Ascent to Felicity by al-Shurunbulali</div>
+                            <p>Covers practical rulings for acts of worship and daily routines, connecting classical text study to everyday obligations.</p>
+                        </div>
+                        <div class="subject-card">
+                            <div class="subject-num">Subject 02</div>
+                            <h4>Aqidah (Creed &amp; Theology)</h4>
+                            <div class="subject-text">al-Aqidah al-Tahawiyyah</div>
+                            <p>Focuses on foundational belief in God's attributes, prophethood, unseen realities, and the Hereafter as taught in this treatise.</p>
+                        </div>
+                        <div class="subject-card">
+                            <div class="subject-num">Subject 03</div>
+                            <h4>Hadith Studies</h4>
+                            <div class="subject-text">Introduction to Hadith Studies by Shaykh Furhan Zubairi</div>
+                            <p>Examines how Prophetic reports were compiled, verified, and passed down, including chain-of-transmission principles, core terminology, and their role in shaping belief and rulings.</p>
+                        </div>
+                        <div class="subject-card">
+                            <div class="subject-num">Subject 04</div>
+                            <h4>Tazkiyah (Spiritual Growth)</h4>
+                            <div class="subject-text">Gender-Tailored Curriculum (Ages 22+)</div>
+                            <p>Dedicated tracks for brothers and sisters addressing character refinement, adult responsibilities, family and community dynamics, and sustaining faith in modern life.</p>
+                        </div>
+                    </div>
+
+                    <aside class="flyer-panel">
+                        <button type="button" class="flyer-thumb-btn" onclick="openLightbox('islamic-sciences-flyer.jpg', 'IHYA NYC Islamic Sciences Flyer')" aria-label="View full Islamic Sciences flyer">
+                            <img src="islamic-sciences-flyer.jpg" alt="IHYA NYC Islamic Sciences 2027 Flyer">
+                        </button>
+                        <p class="flyer-caption">Islamic Sciences Flyer — click to zoom</p>
+                    </aside>
+                </div>
+
+                <div class="tuition-note">
+                    <strong>Tuition:</strong> <del>$700</del> <strong>$500 Early Bird</strong> through January 8, 2027 (25 sessions, online + recordings). Confirm whether Quranic Arabic is bundled or billed separately on the registration form.
+                </div>
+            </article>
+
+            <!-- COURSE 2: QURANIC ARABIC -->
+            <article class="track-block" style="margin-bottom:0;">
+                <div class="track-header">
+                    <div>
+                        <span class="track-kicker">Course 2</span>
+                        <h3>Quranic Arabic</h3>
+                    </div>
+                    <div class="track-schedule">Wednesdays • 6:30–9:00 PM EST</div>
+                </div>
+
+                <div class="track-layout">
+                    <div class="subjects-grid">
+                        <div class="subject-card" style="grid-column: 1 / -1;">
+                            <div class="subject-num">Subject 01</div>
+                            <h4>Foundations of Quranic Vocabulary &amp; Grammar</h4>
+                            <div class="subject-text">No-Nonsense Arabic</div>
+                            <p>Builds core grammatical rules, recurring Quranic vocabulary, and foundational sentence structures through guided exercises. Participants practice recognizing pronouns, identifying basic verb forms, and working through a short Quranic passage.</p>
+                        </div>
+                    </div>
+
+                    <aside class="flyer-panel">
+                        <div class="flyer-placeholder">
+                            <strong>Quranic Arabic</strong>
+                            <span>Wednesdays • 6:30–9:00 PM EST</span>
+                            <span>Flyer coming soon — swap in <code>quranic-arabic-flyer.jpg</code> once exported.</span>
+                        </div>
+                        <p class="flyer-caption">Dedicated flyer slot for Course 2</p>
+                    </aside>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- INSTRUCTORS -->
+    <section id="instructors">
+        <div class="section-inner">
+            <div class="section-header">
+                <h2>Instructors</h2>
+                <p>Dedicated, gender-tailored instruction for brothers and sisters ages 22+.</p>
+            </div>
+            <div class="instructors-grid">
+                <div class="instructor-card">
+                    <span class="track-pill">Brothers Track</span>
+                    <h3>Mufti Aminul Islam</h3>
+                    <p>Leading instruction for the brothers' cohort across the 2027 curriculum.</p>
+                </div>
+                <div class="instructor-card">
+                    <span class="track-pill">Sisters Track</span>
+                    <h3>Shaykha Shamsun Nahar</h3>
+                    <p>Leading instruction for the sisters' cohort across the 2027 curriculum.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCHEDULE & REGISTRATION -->
+    <section id="register">
+        <div class="section-inner">
+            <div class="register-card">
+                <h2>Schedule, Breaks &amp; Registration</h2>
+                <p>Built around working schedules with planned breaks for the Last 10 Nights of Ramadan and Eid (subject to final lunar sighting confirmations).</p>
+                <div class="schedule-summary">
+                    <div class="schedule-box">
+                        <strong>Islamic Sciences</strong>
+                        <span>Mondays, 6:30–9:00 PM EST</span>
+                    </div>
+                    <div class="schedule-box">
+                        <strong>Quranic Arabic</strong>
+                        <span>Wednesdays, 6:30–9:00 PM EST</span>
+                    </div>
+                    <div class="schedule-box">
+                        <strong>Cohort Window</strong>
+                        <span>Jan 18 – Jul 26, 2027 (25 Sessions)</span>
+                    </div>
+                </div>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSekUbdGUuyfdXxBvf3mL6mAGBRz5ANNrDJWqMGDSMDCTE2ZGg/viewform" target="_blank" rel="noopener" class="btn-light">Complete Registration Form →</a>
+                <p class="register-contact">Questions about tracks, prerequisites, or tuition? Email <a href="mailto:ihyanyc@gmail.com">ihyanyc@gmail.com</a>.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="flyerLightbox" onclick="closeLightbox(event)">
+        <div class="lightbox-inner">
+            <button type="button" class="lightbox-close" onclick="closeLightbox()" aria-label="Close flyer preview">&times;</button>
+            <img id="lightboxImg" src="" alt="">
+        </div>
+    </div>
+
+    <footer>
+        <img src="ihya-logo.png" alt="IHYA NYC" class="footer-logo-img">
+        <p>A space for young professionals to reconnect with faith, purpose, and each other.</p>
+        <p style="margin-top:1.5rem;">© 2026 IHYA NYC. All rights reserved.</p>
+        <p style="margin-top:0.5rem;font-size:0.82rem;opacity:0.75;">IHYA NYC is a registered 501(c)(3) nonprofit organization. Contributions are tax-deductible to the extent permitted by law.</p>
+    </footer>
+
+    <script>
+        function openLightbox(src, alt) {
+            const img = document.getElementById('lightboxImg');
+            img.src = src;
+            img.alt = alt;
+            document.getElementById('flyerLightbox').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        function closeLightbox(e) {
+            if (!e || e.target.id === 'flyerLightbox' || e.target.classList.contains('lightbox-close')) {
+                document.getElementById('flyerLightbox').classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        }
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeLightbox();
+        });
+
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            navbar.classList.toggle('scrolled', window.scrollY > 40);
+        });
+
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+        const mobileOverlay = document.getElementById('mobileOverlay');
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            mobileMenuBtn.classList.toggle('active');
+            mobileOverlay.classList.toggle('active');
+        });
+        mobileOverlay.addEventListener('click', () => {
+            navLinks.classList.remove('active');
+            mobileMenuBtn.classList.remove('active');
+            mobileOverlay.classList.remove('active');
+        });
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                mobileMenuBtn.classList.remove('active');
+                mobileOverlay.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
